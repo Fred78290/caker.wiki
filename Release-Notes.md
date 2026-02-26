@@ -19,10 +19,13 @@
 
 1. Edit pages in the local `wiki/` directory.
 2. Review changes and keep navigation in sync (`Home.md` and `_Sidebar.md`).
-3. Publish with:
+3. (Optional) Create a dated release note entry automatically with:
+	- `./Scripts/new-wiki-release-entry.sh`
+	- or `./Scripts/new-wiki-release-entry.sh YYYY-MM-DD`
+4. Publish with:
 	- `GH_TOKEN="$GITHUB_TOKEN" ./Scripts/publish-wiki.sh Fred78290 caker`
 	- or `USE_SSH=1 ./Scripts/publish-wiki.sh Fred78290 caker`
-4. Add a new dated entry in this page for notable documentation updates.
+5. Add notable documentation updates in the new dated entry.
 
 ## Entry template
 
