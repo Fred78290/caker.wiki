@@ -21,6 +21,10 @@ Primary test locations:
 3. Run relevant tests and build checks.
 4. Open a pull request with clear context.
 
+Contributor guide:
+
+- [CONTRIBUTING.md](https://github.com/Fred78290/caker/blob/swiftui/CONTRIBUTING.md)
+
 ## Useful scripts
 
 - `Scripts/build-signed-debug.sh`
