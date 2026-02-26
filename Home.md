@@ -2,9 +2,15 @@
 
 Welcome to the Caker documentation wiki.
 
-Caker is a Swift-based toolchain centered around:
-- `caked`: daemon/service for lifecycle and orchestration
-- `cakectl`: CLI to interact with the daemon
+Caker is a Swift-based virtualization toolchain used to build, launch, and manage virtual machines on macOS.
+
+It is designed around two complementary components:
+- `caked`: the daemon/service that performs VM, image, and network operations
+- `cakectl`: the CLI client used to control `caked`
+
+In typical usage, `cakectl` sends commands to `caked` through gRPC, and `caked` executes lifecycle actions such as build, launch, start/stop, image pull/push, and network management.
+
+Use this wiki as the central reference for architecture, command usage, troubleshooting, and operational workflows.
 
 ## Quick links
 
