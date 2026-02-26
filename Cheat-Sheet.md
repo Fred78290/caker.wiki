@@ -70,3 +70,43 @@ Quick command reference for common daily operations.
 
 - Detailed command groups: [Command Summary](Command-Summary)
 - Troubleshooting: [Troubleshooting](Troubleshooting)
+
+## Real workflows
+
+### 1) Create and start a VM
+
+```bash
+cakectl launch --name demo-vm --cpu 4 --memory 8192 --disk-size 40G --image ghcr.io/example/image:latest
+```
+
+### 2) Start an existing VM, wait for IP, inspect status
+
+```bash
+cakectl start demo-vm
+cakectl waitip demo-vm
+cakectl infos demo-vm
+```
+
+### 3) Open shell and run one command in guest
+
+```bash
+cakectl sh demo-vm
+cakectl exec demo-vm -- uname -a
+```
+
+### 4) Push a local VM image to remote registry
+
+```bash
+cakectl login ghcr.io
+cakectl push demo-vm ghcr.io/<owner>/demo-vm:latest
+cakectl logout ghcr.io
+```
+
+### 5) Create and manage a shared network
+
+```bash
+cakectl networks create --name shared-dev --mode shared --gateway 192.168.105.1 --dhcp-end 192.168.105.254 --netmask 255.255.255.0
+cakectl networks start shared-dev
+cakectl networks infos shared-dev
+cakectl networks stop shared-dev
+```
