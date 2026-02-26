@@ -5,3 +5,4 @@
 - [Architecture](Architecture)
 - [Development](Development)
 - [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
