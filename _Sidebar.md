@@ -4,3 +4,4 @@
 - [Getting Started](Getting-Started)
 - [Architecture](Architecture)
 - [Development](Development)
+- [Troubleshooting](Troubleshooting)
