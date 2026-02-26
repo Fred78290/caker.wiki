@@ -23,3 +23,20 @@
 	- `GH_TOKEN="$GITHUB_TOKEN" ./Scripts/publish-wiki.sh Fred78290 caker`
 	- or `USE_SSH=1 ./Scripts/publish-wiki.sh Fred78290 caker`
 4. Add a new dated entry in this page for notable documentation updates.
+
+## Entry template
+
+Copy/paste this block for the next update:
+
+```markdown
+## YYYY-MM-DD
+
+### Added
+- ...
+
+### Updated
+- ...
+
+### Notes
+- ...
+```
