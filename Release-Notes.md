@@ -14,3 +14,12 @@
 ### Notes
 - Wiki publication requires GitHub Wiki access on the target repository.
 - For private repositories, use `GH_TOKEN`/`GITHUB_TOKEN` or `USE_SSH=1`.
+
+## How to update this wiki
+
+1. Edit pages in the local `wiki/` directory.
+2. Review changes and keep navigation in sync (`Home.md` and `_Sidebar.md`).
+3. Publish with:
+	- `GH_TOKEN="$GITHUB_TOKEN" ./Scripts/publish-wiki.sh Fred78290 caker`
+	- or `USE_SSH=1 ./Scripts/publish-wiki.sh Fred78290 caker`
+4. Add a new dated entry in this page for notable documentation updates.
