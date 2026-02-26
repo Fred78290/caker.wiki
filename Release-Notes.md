@@ -1,5 +1,23 @@
 # Release Notes
 
+## 2026-02-26 (Git log summary - swiftui)
+
+### Added
+- Grand Central Dispatch capabilities for live VM/system status streaming (including `gcd` command and updater flow).
+- gRPC methods for Grand Central dispatcher/update paths and related status stream handling.
+- Additional project dependencies and test plan scaffolding.
+
+### Updated
+- Service startup/shutdown behavior refined.
+- VM start command help/descriptions improved.
+- CLI help request and error handling improved.
+- VM/network runtime reliability improved (status updates, gRPC stability, network startup logic).
+- Shell command handling improved (including safer argument quoting).
+
+### Notes
+- Summary generated from recent commits on branch `swiftui`.
+- See git history for full details: `git log --oneline`.
+
 ## 2026-02-26
 
 ### Added
