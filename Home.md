@@ -14,6 +14,7 @@ Caker is a Swift-based toolchain centered around:
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 - [Release Notes](Release-Notes)
+- [Command Summary](Command-Summary)
 
 ## Repository map
 

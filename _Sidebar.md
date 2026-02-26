@@ -7,3 +7,4 @@
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 - [Release Notes](Release-Notes)
+- [Command Summary](Command-Summary)
