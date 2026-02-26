@@ -6,3 +6,4 @@
 - [Development](Development)
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
+- [Release Notes](Release-Notes)
