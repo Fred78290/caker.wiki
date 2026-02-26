@@ -58,3 +58,4 @@ This page summarizes the `ArgumentParser` commands implemented in:
 
 - Some commands are internal or hidden in help output on `caked` (`vmrun`, some `networks` subcommands).
 - Exact flags/options are defined in the corresponding `*Options` types and command files.
+- If the `caked` service is already active, do not run `caked` commands directly; use `cakectl` to interact with the running service.

@@ -2,6 +2,8 @@
 
 Quick command reference for common daily operations.
 
+> ⚠️ If the `caked` service is active, do not use `caked` directly. Use `cakectl` commands against the running service.
+
 ## VM lifecycle (`cakectl`)
 
 - List VMs:
