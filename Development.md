@@ -16,10 +16,10 @@ Primary test locations:
 
 ## Contribution workflow
 
-1. create a branch from `swiftui`
-2. implement focused changes
-3. run relevant tests/build checks
-4. open a pull request with clear context
+1. Create a branch from `swiftui`.
+2. Implement focused changes.
+3. Run relevant tests and build checks.
+4. Open a pull request with clear context.
 
 ## Useful scripts
 

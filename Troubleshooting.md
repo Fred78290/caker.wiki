@@ -17,7 +17,7 @@ Symptoms:
 
 Checks:
 - run package resolution again from Xcode
-- run `swift build` from repo root
+- run `swift build` from the repository root
 - clear derived data/build cache if needed
 
 ## Wiki publication fails
@@ -26,7 +26,7 @@ Symptoms:
 - `publish-wiki.sh` says it cannot access `<repo>.wiki.git`
 
 Checks:
-- wiki feature enabled in GitHub repo settings
+- wiki feature is enabled in GitHub repository settings
 - token exists: `GITHUB_TOKEN` or `GH_TOKEN`
 - SSH mode if needed: `USE_SSH=1`
 

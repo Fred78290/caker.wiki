@@ -8,7 +8,7 @@
 
 ## Build
 
-Use one of the project scripts from repository root:
+Run one of the project scripts from the repository root:
 
 - `./Scripts/build-signed-debug.sh`
 - `./Scripts/build-signed-release.sh`
@@ -18,7 +18,7 @@ If build scripts fail, verify:
 - signing entitlements in `Resources/`
 - local Xcode signing configuration
 
-## Main commands
+## Core commands
 
 The project contains two principal binaries:
 
