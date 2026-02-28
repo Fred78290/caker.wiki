@@ -1,12 +1,12 @@
 # Release Notes
 
-## 2026-02-27 (Git log summary - main)
+## 2026-02-28 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- Configures Git user for wiki pushes
+- Clarifies `cakectl` command usage and import types
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
