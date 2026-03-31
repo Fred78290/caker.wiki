@@ -6,6 +6,7 @@
 - See commit highlights below.
 
 ### Updated
+- Updates build artifact paths and output directory
 - Parameterizes build artifact paths and aligns PKG notarization logic
 - Parameterizes test execution and keychain setup in the release workflow
 - Excludes auxiliary workflows from release triggers
@@ -105,7 +106,6 @@
 - Remove unused import in VirtualMachineSettingsView
 - Set black background for VNC view
 - Manage VM display modes based on agent and VNC availability
-- Manage interactive shell lifecycle based on agent status
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `snapshot`.
