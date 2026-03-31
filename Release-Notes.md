@@ -6,6 +6,7 @@
 - See commit highlights below.
 
 ### Updated
+- Parameterizes build artifact paths and aligns PKG notarization logic
 - Parameterizes test execution and keychain setup in the release workflow
 - Excludes auxiliary workflows from release triggers
 - Updates Homebrew package for envsubst installation
@@ -105,7 +106,6 @@
 - Set black background for VNC view
 - Manage VM display modes based on agent and VNC availability
 - Manage interactive shell lifecycle based on agent status
-- Explicitly type configuration ranges in settings and wizard views
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `snapshot`.
