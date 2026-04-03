@@ -1,12 +1,12 @@
 # Release Notes
 
-## 2026-03-31 (Git log summary - main)
+## 2026-04-03 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- Merge pull request #10 from Fred78290/sparkle-integration
+- Updates script to use lowercase release notes path
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
