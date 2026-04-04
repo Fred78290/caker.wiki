@@ -1,12 +1,12 @@
 # Release Notes
 
-## 2026-04-03 (Git log summary - main)
+## 2026-04-04 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- Updates script to use lowercase release notes path
+- Adds Sparkle CLI tools setup to release workflow
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
