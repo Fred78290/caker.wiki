@@ -7,6 +7,25 @@
 
 ### Updated
 - Adds Sparkle CLI tools setup to release workflow
+- Adds developer ID to workflow environment variables
+- Removes automated Sparkle release workflow
+- Refactors keychain env usage for workflow consistency
+- Reorders release note and publish steps in workflow
+- Unifies artifact naming and refines plugin resource handling
+- Switches caked target from .app to .bundle packaging
+- Fixes directory check by using correct property
+- Update error messages for missing paths
+- Prevents non-directory URLs from being returned
+- Restructures plugin packaging and introduces caked.app bundle
+- Refactors privilege escalation for file installation
+- Adds admin authorization helper with custom prompt
+- Stores home directory as absolute URL
+- Ensures certificate presence at app launch
+- Update .github/workflows/sparkle-release.yml
+- Update .github/workflows/release.yaml
+- Updates build artifact paths and output directory
+- Parameterizes build artifact paths and aligns PKG notarization logic
+- Parameterizes test execution and keychain setup in the release workflow
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
