@@ -6,7 +6,7 @@
 - See commit highlights below.
 
 ### Updated
-- Updates workflow triggers and ignores for scripts and templates
+- Simplifies wiki publishing script arguments
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
