@@ -1,5 +1,37 @@
 # Release Notes
 
+## 2026-04-05 (Git log summary - main)
+
+### Added
+- See commit highlights below.
+
+### Updated
+- Revert commit
+- Improve workflow triggers and checkout options
+- Simplifies wiki publishing script arguments
+- Switches workflow to self-hosted runner
+- Updates workflow triggers and ignores for scripts and templates
+- Sets default Git user for wiki publish workflow
+- Update GitHub Actions to latest major versions
+- Expands default release paths to include workflows
+- Adds Sparkle CLI tools setup to release workflow
+- Adds developer ID to workflow environment variables
+- Removes automated Sparkle release workflow
+- Refactors keychain env usage for workflow consistency
+- Reorders release note and publish steps in workflow
+- Unifies artifact naming and refines plugin resource handling
+- Switches caked target from .app to .bundle packaging
+- Fixes directory check by using correct property
+- Update error messages for missing paths
+- Prevents non-directory URLs from being returned
+- Restructures plugin packaging and introduces caked.app bundle
+- Refactors privilege escalation for file installation
+
+### Notes
+- Summary generated automatically from recent git commits on branch `main`.
+- Command used: `git log --no-merges --oneline -n 20 -- Sources wiki .github/workflows`.
+
+
 ## 2026-03-26 (Git log summary - main)
 
 ### Added
