@@ -1,5 +1,37 @@
 # Release Notes
 
+## 2026-04-08 (Git log summary - main)
+
+### Added
+- See commit highlights below.
+
+### Updated
+- Improves release workflow sequencing and appcast generation logic
+- Improves repository cleanup in release workflow
+- Improves release stability and appcast deployment
+- Refactors release workflow and improves localization support
+- Add Sparkle key secrets and remove Homebrew auto-update
+- Wrong typo
+- Debug
+- Enables debug mode for deployment script and removes cleanup
+- Switches runner to self-hosted and fixes release version tagging
+- Fix jq syntax and update trigger path for artifact handler
+- Verify wiki job success in artifact handler
+- Add checkout step to wiki publishing job
+- Explicitly specify repository for gh release creation
+- Refactors release workflow for modular artifact and appcast handling
+- Refine version substitution in release workflow
+- Standardize release tagging and automate appcast deployment
+- Revert commit
+- Improve workflow triggers and checkout options
+- Simplifies wiki publishing script arguments
+- Switches workflow to self-hosted runner
+
+### Notes
+- Summary generated automatically from recent git commits on branch `main`.
+- Command used: `git log --no-merges --oneline -n 20 -- Sources wiki .github/workflows`.
+
+
 ## 2026-03-26 (Git log summary - main)
 
 ### Added
