@@ -1,31 +1,31 @@
 # Release Notes
 
-## 2026-05-29 (Git log summary - main)
+## 2026-06-11 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- docs: Document new REST API, Web UI, image conversion, and VNC features
-- Add remote control feature to About view
-- Fix three bugs found in code review: TLS cert force unwrap, Basic auth colon crash, and updateAccessDate wrong resource key
-- Integrate native Swift VMDK to raw converter
-- fix: Mark generated Protobuf types as nonisolated
-- Always report initial 0% progress
-- fix: remove unused import Combine; rename proto Certificat → Certificate
-- Integrate native Swift QCOW2 to raw converter
-- Remove trailing blank lines from Convert command
-- Introduce `windowBits` configuration for Zlib inflate streams
-- Add `convert` command for qcow2 to raw image conversion
-- Log errors when configuring disk attachments
-- Configure Sparkle for conditional compilation
-- Conditionally compile Sparkle update features
-- Use `let` for LXD console metadata
-- Remove conditional return for file access date
-- Protect LXD runner phase with mutex for thread safety
-- Ensure LXD operation is registered before task creation
-- Exclude VNC password from LXD console `fds` secrets
-- Remove unnecessary `try?` from LXD progress handler
+- feat: Add privacy policy to documentation
+- feat: Reduce agent connection shutdown timeout for responsive VM termination
+- feat: Enhance Darwin VM termination using agent connection
+- feat: Enhance VM lifecycle management for robust termination and suspension
+- feat: Restrict VM snapshot operations to ARM64 architecture
+- feat: Implement graceful application termination with running VMs
+- feat: Restrict VM suspendability to macOS (Darwin) guests
+- feat: Enable direct VM resume and asynchronous UI feedback
+- Improves VM pause/resume and state restore handling
+- feat: Prevent suspending non-suspendable VMs
+- fix: Prevent redundant progress percentage updates in launch stream
+- fix: Prevent redundant progress percentage updates
+- feat: Implement UI for predefined ISO and IPSW image selection
+- feat: Add predefined ISO and IPSW images for VM creation
+- feat: Enhance VM state restoration with async/await bridging
+- feat: Implement gRPC/XPC signaling for VM suspend and restart
+- feat: Use gRPC to stop caked service in sandboxed environments
+- feat: Implement `StopService` gRPC for daemon graceful shutdown
+- feat: Adapt for App Sandbox compatibility
+- feat: Add 'sandbox' command to cakectl
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
