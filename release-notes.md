@@ -6,6 +6,8 @@
 - See commit highlights below.
 
 ### Updated
+- docs: Add privacy policy link to wiki sidebar
+- fix: move Setup Pages step before Jekyll build in deploy job
 - feat: Add privacy policy to documentation
 - feat: Reduce agent connection shutdown timeout for responsive VM termination
 - feat: Enhance Darwin VM termination using agent connection
@@ -24,8 +26,6 @@
 - feat: Implement gRPC/XPC signaling for VM suspend and restart
 - feat: Use gRPC to stop caked service in sandboxed environments
 - feat: Implement `StopService` gRPC for daemon graceful shutdown
-- feat: Adapt for App Sandbox compatibility
-- feat: Add 'sandbox' command to cakectl
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
