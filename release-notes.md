@@ -6,6 +6,9 @@
 - See commit highlights below.
 
 ### Updated
+- docs: Update wiki for web UI auth, `caker` GUI, and service listen options
+- feat: Prevent bridging physical interfaces when vmnet is active
+- chore: Elevate log level for externally managed network interfaces
 - docs: Improve privacy policy rendering and navigation
 - chore: Trigger wiki sync on workflow definition changes
 - chore: Use GitHub Actions expression for repository name
@@ -23,9 +26,6 @@
 - Improves VM pause/resume and state restore handling
 - feat: Prevent suspending non-suspendable VMs
 - fix: Prevent redundant progress percentage updates in launch stream
-- fix: Prevent redundant progress percentage updates
-- feat: Implement UI for predefined ISO and IPSW image selection
-- feat: Add predefined ISO and IPSW images for VM creation
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
