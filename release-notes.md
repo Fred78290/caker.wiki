@@ -6,6 +6,9 @@
 - See commit highlights below.
 
 ### Updated
+- docs: Improve project architecture and component documentation
+- refactor: Consolidate item validation logic for 'configChanged' state
+- feat: Add "Shared mount" toggle to mount detail view
 - feat: Add and localize new progress and UI messages
 - docs: Refine Caker product descriptions and component overview
 - docs: Update wiki for web UI auth, `caker` GUI, and service listen options
@@ -23,9 +26,6 @@
 - feat: Enhance VM lifecycle management for robust termination and suspension
 - feat: Restrict VM snapshot operations to ARM64 architecture
 - feat: Implement graceful application termination with running VMs
-- feat: Restrict VM suspendability to macOS (Darwin) guests
-- feat: Enable direct VM resume and asynchronous UI feedback
-- Improves VM pause/resume and state restore handling
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
