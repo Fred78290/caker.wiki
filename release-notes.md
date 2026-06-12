@@ -6,6 +6,7 @@
 - See commit highlights below.
 
 ### Updated
+- docs: Document 'certificate' command, remove 'gcd' from summary
 - docs: Improve project architecture and component documentation
 - refactor: Consolidate item validation logic for 'configChanged' state
 - feat: Add "Shared mount" toggle to mount detail view
@@ -25,7 +26,6 @@
 - feat: Enhance Darwin VM termination using agent connection
 - feat: Enhance VM lifecycle management for robust termination and suspension
 - feat: Restrict VM snapshot operations to ARM64 architecture
-- feat: Implement graceful application termination with running VMs
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
