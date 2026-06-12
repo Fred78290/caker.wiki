@@ -6,6 +6,9 @@
 - See commit highlights below.
 
 ### Updated
+- docs: Improve privacy policy rendering and navigation
+- chore: Trigger wiki sync on workflow definition changes
+- chore: Use GitHub Actions expression for repository name
 - docs: Enhance privacy policy language and improve Jekyll build stability
 - docs: Add privacy policy link to wiki sidebar
 - fix: move Setup Pages step before Jekyll build in deploy job
@@ -23,9 +26,6 @@
 - fix: Prevent redundant progress percentage updates
 - feat: Implement UI for predefined ISO and IPSW image selection
 - feat: Add predefined ISO and IPSW images for VM creation
-- feat: Enhance VM state restoration with async/await bridging
-- feat: Implement gRPC/XPC signaling for VM suspend and restart
-- feat: Use gRPC to stop caked service in sandboxed environments
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
