@@ -1,11 +1,12 @@
 # Release Notes
 
-## 2026-06-11 (Git log summary - main)
+## 2026-06-12 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- docs: Enhance privacy policy language and improve Jekyll build stability
 - docs: Add privacy policy link to wiki sidebar
 - fix: move Setup Pages step before Jekyll build in deploy job
 - feat: Add privacy policy to documentation
@@ -25,7 +26,6 @@
 - feat: Enhance VM state restoration with async/await bridging
 - feat: Implement gRPC/XPC signaling for VM suspend and restart
 - feat: Use gRPC to stop caked service in sandboxed environments
-- feat: Implement `StopService` gRPC for daemon graceful shutdown
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
