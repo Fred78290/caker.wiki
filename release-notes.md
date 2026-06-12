@@ -6,6 +6,8 @@
 - See commit highlights below.
 
 ### Updated
+- feat: Add and localize new progress and UI messages
+- docs: Refine Caker product descriptions and component overview
 - docs: Update wiki for web UI auth, `caker` GUI, and service listen options
 - feat: Prevent bridging physical interfaces when vmnet is active
 - chore: Elevate log level for externally managed network interfaces
@@ -24,8 +26,6 @@
 - feat: Restrict VM suspendability to macOS (Darwin) guests
 - feat: Enable direct VM resume and asynchronous UI feedback
 - Improves VM pause/resume and state restore handling
-- feat: Prevent suspending non-suspendable VMs
-- fix: Prevent redundant progress percentage updates in launch stream
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
