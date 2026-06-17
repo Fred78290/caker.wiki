@@ -1,31 +1,31 @@
 # Release Notes
 
-## 2026-06-12 (Git log summary - main)
+## 2026-06-17 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- docs: Document 'certificate' command, remove 'gcd' from summary
-- docs: Improve project architecture and component documentation
-- refactor: Consolidate item validation logic for 'configChanged' state
-- feat: Add "Shared mount" toggle to mount detail view
-- feat: Add and localize new progress and UI messages
-- docs: Refine Caker product descriptions and component overview
-- docs: Update wiki for web UI auth, `caker` GUI, and service listen options
-- feat: Prevent bridging physical interfaces when vmnet is active
-- chore: Elevate log level for externally managed network interfaces
-- docs: Improve privacy policy rendering and navigation
-- chore: Trigger wiki sync on workflow definition changes
-- chore: Use GitHub Actions expression for repository name
-- docs: Enhance privacy policy language and improve Jekyll build stability
-- docs: Add privacy policy link to wiki sidebar
-- fix: move Setup Pages step before Jekyll build in deploy job
-- feat: Add privacy policy to documentation
-- feat: Reduce agent connection shutdown timeout for responsive VM termination
-- feat: Enhance Darwin VM termination using agent connection
-- feat: Enhance VM lifecycle management for robust termination and suspension
-- feat: Restrict VM snapshot operations to ARM64 architecture
+- fix: Guard block-device VMs against copy/template and align SpawnOptions netIfnames default
+- feat: Document physical block device support and cloud-init for 'spawn'
+- feat: Update macOS 26.5 IPSW image to 26.5.1
+- feat: Restrict image sources for existing root disk installations
+- feat: Enable direct download of remote ISO images for root disks
+- feat: Enable network interface naming by default
+- feat: Standardize disk size units to GiB
+- feat: Consolidate root disk configuration in VM wizard
+- feat: Enable specifying size for new virtual disks in VM settings
+- feat: Allow force stop of VMs via Option key in UI
+- feat: Allow retry of physical disk access after interactive unmount
+- feat: Add interactive unmount for physical disk volumes
+- feat: Apply exclusive lock for physical disk access and improve permissions advice
+- feat: Enhance error alerting for GRPC and validation errors
+- feat: Default network interface enumeration to ifnames
+- fix: Correct netIfnames logic for network interface naming
+- feat: Add configurable Cloud-Init and advanced macOS VM options to 'spawn'
+- feat: Add `spawn` command to create VMs from existing disks
+- feat: Default network interface enumeration to off
+- feat: Add VM wizard UI for specifying existing root disk
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
