@@ -1,36 +1,46 @@
 # Release Notes
 
-## 2026-06-17 (Git log summary - main)
+## 2026-06-18 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- refactor: Extend MainActor enforcement to VM creation and error handling
+- fix: handle non-string NSError userInfo keys in CodableError
+- Potential fix for pull request finding
+- refactor: Extend MainActor enforcement to VM setup and execution
+- refactor: Wrap `VZMacOSInstaller` for `Sendable` compatibility
+- chore: Clean up personalized bundles on driver deallocation
+- refactor: Decouple VM creation in `IPSWInstaller` and enforce MainActor
+- refactor: enforce memory ownership for VIWaitForDeviceWithECID device
+- perf: run blocking AMRestore operations on dedicated thread
+- refactor: remove arm64 restriction for VZMacMachineIdentifier ECID
+- feat: enable cancellation of AMRestore IPSW installations
+- refactor: restrict VirtualInstallSPI and related components to arm64 builds
+- refactor: clarify AMRestore progress handler type bridging
+- fix: apply review suggestions to AMRestore backend
+- docs: Document macOS 27+ IPSW installation with AMRestore backend
+- feat: add AMRestore backend for macOS 27+ IPSW installation
 - fix: Guard block-device VMs against copy/template and align SpawnOptions netIfnames default
 - feat: Document physical block device support and cloud-init for 'spawn'
 - feat: Update macOS 26.5 IPSW image to 26.5.1
 - feat: Restrict image sources for existing root disk installations
-- feat: Enable direct download of remote ISO images for root disks
-- feat: Enable network interface naming by default
-- feat: Standardize disk size units to GiB
-- feat: Consolidate root disk configuration in VM wizard
-- feat: Enable specifying size for new virtual disks in VM settings
-- feat: Allow force stop of VMs via Option key in UI
-- feat: Allow retry of physical disk access after interactive unmount
-- feat: Add interactive unmount for physical disk volumes
-- feat: Apply exclusive lock for physical disk access and improve permissions advice
-- feat: Enhance error alerting for GRPC and validation errors
-- feat: Default network interface enumeration to ifnames
-- fix: Correct netIfnames logic for network interface naming
-- feat: Add configurable Cloud-Init and advanced macOS VM options to 'spawn'
-- feat: Add `spawn` command to create VMs from existing disks
-- feat: Default network interface enumeration to off
-- feat: Add VM wizard UI for specifying existing root disk
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
 - Command used: `git log --no-merges --oneline -n 20 -- Sources wiki .github/workflows`.
 
+
+## 2026-06-17
+
+### Added
+- **macOS 27 (Golden Gate) installation backend** (non-App Store builds, Apple Silicon only): Caker now installs macOS 27 guests using the private `AppleMobileDeviceRestore` (AMRestore) framework instead of `VZMacOSInstaller`. This works around the `VZMacOSInstaller` regression that stalls at ~78% when installing macOS 27 guests on a macOS 26 host ([utmapp/UTM#7746](https://github.com/utmapp/UTM/issues/7746)). The new path is selected automatically whenever the IPSW targets macOS 27 or later, and can be force-enabled on any version with the `CakerForceVirtualInstallBackend` UserDefaults key.
+
+### Notes
+- AMRestore talks to system daemons (`com.apple.mobile.restored`) that are blocked by the App Sandbox, so this feature is intentionally absent from the App Store build.
+- Restore logs are written to `~/Library/Application Support/Caker/VirtualInstall/Logs/`.
+- See the [FAQ](faq) and [Troubleshooting](troubleshooting) pages for diagnosis guidance.
 
 ## 2026-05-29
 
