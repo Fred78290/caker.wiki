@@ -1,31 +1,31 @@
 # Release Notes
 
-## 2026-06-18 (Git log summary - main)
+## 2026-06-20 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- refactor: Extend MainActor enforcement to VM creation and error handling
-- fix: handle non-string NSError userInfo keys in CodableError
+- feat: Enable macOS 27+ guest installation in App Store builds
+- feat: Correct conditional compilation for VirtualInstallSPI backend
+- feat: Enhance VM creation reliability and error reporting
+- feat: Conditionally compile IPSW installer for arm64
+- feat: Update DFU restore mode setting label
+- feat: Expand tilde in build option file paths
+- feat: Propagate build errors via build stream
+- feat: enable virtual install backend and DFU mode for App Store builds
+- fix: Ensure reliable IPSW installer cancellation in async contexts
+- fix: Correct VZMacOSInstaller lifecycle for queued IPSW installs
 - Potential fix for pull request finding
-- refactor: Extend MainActor enforcement to VM setup and execution
-- refactor: Wrap `VZMacOSInstaller` for `Sendable` compatibility
-- chore: Clean up personalized bundles on driver deallocation
-- refactor: Decouple VM creation in `IPSWInstaller` and enforce MainActor
-- refactor: enforce memory ownership for VIWaitForDeviceWithECID device
-- perf: run blocking AMRestore operations on dedicated thread
-- refactor: remove arm64 restriction for VZMacMachineIdentifier ECID
-- feat: enable cancellation of AMRestore IPSW installations
-- refactor: restrict VirtualInstallSPI and related components to arm64 builds
-- refactor: clarify AMRestore progress handler type bridging
-- fix: apply review suggestions to AMRestore backend
-- docs: Document macOS 27+ IPSW installation with AMRestore backend
-- feat: add AMRestore backend for macOS 27+ IPSW installation
-- fix: Guard block-device VMs against copy/template and align SpawnOptions netIfnames default
-- feat: Document physical block device support and cloud-init for 'spawn'
-- feat: Update macOS 26.5 IPSW image to 26.5.1
-- feat: Restrict image sources for existing root disk installations
+- Potential fix for pull request finding
+- Discard uneeded import
+- refactor: Reset gcdStarted state early during GrandCentral termination
+- refactor: Enhance GrandCentral state management and watcher logic
+- feat: Set VM status to running on external process detection
+- refactor: Make DirWatcher callback non-throwing
+- feat: Enhance VM directory watcher for robustness and detailed logging
+- feat: Monitor VM directories in app mode
+- refactor: Simplify CodableError userInfo key handling
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
