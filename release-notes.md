@@ -1,5 +1,37 @@
 # Release Notes
 
+## 2026-06-22 (Git log summary - main)
+
+### Added
+- See commit highlights below.
+
+### Updated
+- Ensure full Git history is available in release workflow
+- Ensure `CI.release` always returns a string
+- Potential fix for pull request finding
+- Potential fix for pull request finding
+- Overhauls the project's versioning strategy to provide a more consistent and automated approach.
+- fix: Eagerly update VM status and handle creation failures
+- docs: Sync release notes from main branch git log
+- feat: Enable macOS 27+ guest installation in App Store builds
+- feat: Correct conditional compilation for VirtualInstallSPI backend
+- feat: Enhance VM creation reliability and error reporting
+- feat: Conditionally compile IPSW installer for arm64
+- feat: Update DFU restore mode setting label
+- feat: Expand tilde in build option file paths
+- feat: Propagate build errors via build stream
+- feat: enable virtual install backend and DFU mode for App Store builds
+- fix: Ensure reliable IPSW installer cancellation in async contexts
+- fix: Correct VZMacOSInstaller lifecycle for queued IPSW installs
+- Potential fix for pull request finding
+- Potential fix for pull request finding
+- Discard uneeded import
+
+### Notes
+- Summary generated automatically from recent git commits on branch `main`.
+- Command used: `git log --no-merges --oneline -n 20 -- Sources wiki .github/workflows`.
+
+
 ## 2026-06-20 (Git log summary - main)
 
 ### Added
