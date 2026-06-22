@@ -6,6 +6,7 @@
 - See commit highlights below.
 
 ### Updated
+- docs: document App Store limitation on raw disk (physical block device) access
 - Ensure full Git history is available in release workflow
 - Ensure `CI.release` always returns a string
 - Potential fix for pull request finding
@@ -25,7 +26,6 @@
 - fix: Correct VZMacOSInstaller lifecycle for queued IPSW installs
 - Potential fix for pull request finding
 - Potential fix for pull request finding
-- Discard uneeded import
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
