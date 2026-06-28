@@ -1,37 +1,5 @@
 # Release Notes
 
-## 2026-06-27 (Git log summary - main)
-
-### Added
-- See commit highlights below.
-
-### Updated
-- docs: add compose command set documentation
-- refactor(remote): atomic read-modify-write for RemoteDatabase
-- refactor(compose): atomic read-modify-write for ComposeFileDatabase
-- fix(compose): address 9 correctness bugs from code review
-- Adds service filtering and force/stop flags to compose operations
-- Tracks compose service instances by identity
-- Refactors guard statements for improved readability
-- Makes network external flag optional
-- Replaces error-throwing renders with logged output
-- Adds error handling to compose ps command
-- Refactors code style for consistency and readability
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-
-### Notes
-- Summary generated automatically from recent git commits on branch `main`.
-- Command used: `git log --no-merges --oneline -n 20 -- Sources wiki .github/workflows`.
-
-
 ## 2026-06-20 (Git log summary - main)
 
 ### Added
