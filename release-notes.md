@@ -1,5 +1,37 @@
 # Release Notes
 
+## 2026-07-05 (Git log summary - main)
+
+### Added
+- See commit highlights below.
+
+### Updated
+- Fix: Copilot goes wrong
+- Potential fix for pull request finding
+- Potential fix for pull request finding
+- Potential fix for pull request finding
+- Potential fix for pull request finding
+- Potential fix for pull request finding
+- Potential fix for pull request finding
+- Potential fix for pull request finding
+- Potential fix for pull request finding
+- Potential fix for pull request finding
+- feat: Document ASIF disk format, defaults, and App Store resize constraints
+- fix: flush sandboxed pipe handlers before reading output
+- feat: Enhance disk configuration and sandboxed command execution robustness
+- feat: Enhance sandboxed ASIF disk handling and provide resize guidance
+- feat: Cache VM config in VMLocation and mark types as Sendable
+- refactor: Replace NIO future/promise pattern with synchronous `Task.sync` in `runCakedWithUnixTask`
+- fix: Pass size as `G`-suffixed string to `diskutil image` instead of computing bytes manually
+- fix: Move `diskSize` default initialisation into `init` and correct GiB unit naming
+- fix: prevent saving invalid VM settings values
+- feat: Refactor `Shell.exec` to accept a completion handler and add sandbox-safe disk and process execution utilities
+
+### Notes
+- Summary generated automatically from recent git commits on branch `main`.
+- Command used: `git log --no-merges --oneline -n 20 -- Sources wiki .github/workflows`.
+
+
 ## 2026-06-20 (Git log summary - main)
 
 ### Added
