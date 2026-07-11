@@ -1,29 +1,29 @@
-## 2026-07-07 (Git log summary - main)
+## 2026-07-11 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- docs: reconcile AMRestore availability and add French disk-format anchor
-- feat: Enhance documentation bilingual support with class-based toggling
+- Update docs and integration tests to reflect --secure → --disable-tls rename
+- Remove hardcoded --rest/--tcp flags and address forwarding from daemon launch arguments
+- Expose --disable-tls flag with localized help text
+- Rename service --secure/--insecure flags to --disable-tls
+- Run template duplicate operation asynchronously using a detached task
+- Trigger template status update on duplicate command and fix status method call
+- Fix inverted condition for template creation success check
+- Adds real-time template and remote status streaming
+- feat: implement file monitoring for templates and remotes
+- refactor: extract magic strings to Home static constants
+- feat: add rm/ls aliases to delete/list subcommands
+- refactor: consolidate isAgentRunning into single tuple-returning var
+- Fix blocking gRPC calls on MainActor in addRemote and templateInfos
+- Add French localization for template management options and fix Config.plist error key casing
 - Potential fix for pull request finding
 - Potential fix for pull request finding
 - Potential fix for pull request finding
 - Potential fix for pull request finding
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-- feat: Add French localization to documentation and generalize language toggle
-- fix: Add 'both' case to TunnelInfo.ProtocolEnum
-- chore: Conditionally retrieve bridged network configuration
-- chore: Always use ephemeral keychains in CI workflows
-- chore: Conditionally unlock keychain for release workflow
-- chore: Conditionally unlock keychain for CI tests
-- feat: Add password to common build request
-- feat: Improve ASIF disk format handling in sandboxed environments
-- refactor: Update diskSize initialization logic in VM config
-- feat: Propagate disk format across VM configuration types
-- Fix: Copilot goes wrong
+- feat: add remote image browsing and add-remote wizard
+- feat: add template duplicate/info support and detail view UI
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
