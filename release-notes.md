@@ -1,29 +1,29 @@
-## 2026-07-11 (Git log summary - main)
+## 2026-07-15 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- Update docs and integration tests to reflect --secure → --disable-tls rename
-- Remove hardcoded --rest/--tcp flags and address forwarding from daemon launch arguments
-- Expose --disable-tls flag with localized help text
-- Rename service --secure/--insecure flags to --disable-tls
-- Run template duplicate operation asynchronously using a detached task
-- Trigger template status update on duplicate command and fix status method call
-- Fix inverted condition for template creation success check
-- Adds real-time template and remote status streaming
-- feat: implement file monitoring for templates and remotes
-- refactor: extract magic strings to Home static constants
-- feat: add rm/ls aliases to delete/list subcommands
-- refactor: consolidate isAgentRunning into single tuple-returning var
-- Fix blocking gRPC calls on MainActor in addRemote and templateInfos
-- Add French localization for template management options and fix Config.plist error key casing
+- fix: reject invalid stop flag combinations
 - Potential fix for pull request finding
 - Potential fix for pull request finding
 - Potential fix for pull request finding
-- Potential fix for pull request finding
-- feat: add remote image browsing and add-remote wizard
-- feat: add template duplicate/info support and detail view UI
+- fix(imds): apply arp_notify sysctl immediately on first boot
+- docs(imds): sync public-ipv4 resolution comments and wiki with ARP-first order
+- fix(imds): apply arp_notify sysctl immediately on first boot
+- refactor(network): delete stale socket and PID files
+- feat(imds): enhance public IP resolution using agent and ARP probe
+- feat(l10n): add new localization strings and correct casing
+- refactor(pf): enhance pfctl debugging and output handling
+- feat(imds): implement /latest endpoint and update API versions
+- refactor: Enhance file permission error logging
+- refactor(imds): consolidate pf redirects and remove --imds-redirect
+- feat(imds): add public-ipv4 and public-hostname metadata endpoints
+- feat(imds): implement GET / returning the supported API version list
+- refactor: Centralize and harden pfctl command execution
+- feat(options): Default network interface naming to ifnames
+- refactor: Use Swift Concurrency for non-blocking wait in waitPID
+- Migrates config storage from Keychain to UserDefaults
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
