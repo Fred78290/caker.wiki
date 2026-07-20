@@ -1,29 +1,29 @@
-## 2026-07-15 (Git log summary - main)
+## 2026-07-20 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- fix: reject invalid stop flag combinations
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-- Potential fix for pull request finding
-- fix(imds): apply arp_notify sysctl immediately on first boot
-- docs(imds): sync public-ipv4 resolution comments and wiki with ARP-first order
-- fix(imds): apply arp_notify sysctl immediately on first boot
-- refactor(network): delete stale socket and PID files
-- feat(imds): enhance public IP resolution using agent and ARP probe
-- feat(l10n): add new localization strings and correct casing
-- refactor(pf): enhance pfctl debugging and output handling
-- feat(imds): implement /latest endpoint and update API versions
-- refactor: Enhance file permission error logging
-- refactor(imds): consolidate pf redirects and remove --imds-redirect
-- feat(imds): add public-ipv4 and public-hostname metadata endpoints
-- feat(imds): implement GET / returning the supported API version list
-- refactor: Centralize and harden pfctl command execution
-- feat(options): Default network interface naming to ifnames
-- refactor: Use Swift Concurrency for non-blocking wait in waitPID
-- Migrates config storage from Keychain to UserDefaults
+- docs(wiki): Add Sandbox page documenting App Sandbox restrictions and behavior
+- refactor(Config): Apply consistent formatting and code style cleanup
+- fix(symlink): Gracefully handle symlink creation failures instead of throwing
+- fix(socket): Correct path length guard logic and sandbox check in socketPath
+- refactor(VMLocation): Simplify status check in waitIP using guard statement
+- feat(sandbox): Add --sandbox flag to caked CLI and make isApplicationSandboxed settable
+- feat(sandbox): Expand valid share points to include Documents and Downloads folders, and surface sandbox violations in UI
+- feat(sandbox): Enforce file access restrictions for disks, sockets, and share points under sandboxed App Store builds
+- fix(mount-point): Change default source path from `~` to `~/Public/`
+- feat(ui): Add `directoryURL` parameter to `selectFolder` to set the initial directory
+- feat(sandbox): Add sandbox path validation helpers for share points and home directories
+- fix(cloud-init): Accept raw SSH public key strings in addition to file paths
+- feat(import): Add App Store build support with auto-discovery and temp home for sandboxed imports
+- fix(lxd): Pass `all: true` when fetching networks in REST controller
+- fix(lxd): Use network managed flag and running state for network status
+- fix(imds): Log correct port when IMDS server needs PF redirect
+- feat(ui): Add item validation to all new-item settings views with localized error messages
+- refactor(ui): Replace `loadNetworks()` call with `networks` property in network attachment views
+- refactor(grpc): Move `Validatable` conformances for tunnel attachment types out of gRPC layer
+- fix(grpc): Reject socket bind paths that exceed the Unix domain socket length limit
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
