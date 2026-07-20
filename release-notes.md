@@ -4,6 +4,7 @@
 - See commit highlights below.
 
 ### Updated
+- docs: wire wiki/sandbox.md into the GitHub Pages sync
 - docs(wiki): Add Sandbox page documenting App Sandbox restrictions and behavior
 - refactor(Config): Apply consistent formatting and code style cleanup
 - fix(symlink): Gracefully handle symlink creation failures instead of throwing
@@ -23,7 +24,6 @@
 - feat(ui): Add item validation to all new-item settings views with localized error messages
 - refactor(ui): Replace `loadNetworks()` call with `networks` property in network attachment views
 - refactor(grpc): Move `Validatable` conformances for tunnel attachment types out of gRPC layer
-- fix(grpc): Reject socket bind paths that exceed the Unix domain socket length limit
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
