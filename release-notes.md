@@ -1,29 +1,29 @@
-## 2026-07-20 (Git log summary - main)
+## 2026-10-01 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- docs: wire wiki/sandbox.md into the GitHub Pages sync
-- docs(wiki): Add Sandbox page documenting App Sandbox restrictions and behavior
-- refactor(Config): Apply consistent formatting and code style cleanup
-- fix(symlink): Gracefully handle symlink creation failures instead of throwing
-- fix(socket): Correct path length guard logic and sandbox check in socketPath
-- refactor(VMLocation): Simplify status check in waitIP using guard statement
-- feat(sandbox): Add --sandbox flag to caked CLI and make isApplicationSandboxed settable
-- feat(sandbox): Expand valid share points to include Documents and Downloads folders, and surface sandbox violations in UI
-- feat(sandbox): Enforce file access restrictions for disks, sockets, and share points under sandboxed App Store builds
-- fix(mount-point): Change default source path from `~` to `~/Public/`
-- feat(ui): Add `directoryURL` parameter to `selectFolder` to set the initial directory
-- feat(sandbox): Add sandbox path validation helpers for share points and home directories
-- fix(cloud-init): Accept raw SSH public key strings in addition to file paths
-- feat(import): Add App Store build support with auto-discovery and temp home for sandboxed imports
-- fix(lxd): Pass `all: true` when fetching networks in REST controller
-- fix(lxd): Use network managed flag and running state for network status
-- fix(imds): Log correct port when IMDS server needs PF redirect
-- feat(ui): Add item validation to all new-item settings views with localized error messages
-- refactor(ui): Replace `loadNetworks()` call with `networks` property in network attachment views
-- refactor(grpc): Move `Validatable` conformances for tunnel attachment types out of gRPC layer
+- Activate sigintSrc before launching client
+- fix(compose-dns): log when the coordinator's poll loop stops
+- fix(compose-dns): write composeDnsPID when polling starts, not when the server binds
+- docs(compose-dns): sync docs with upstream commits, fix two small regressions
+- fix(compose-template): use DNS hostname and `myapp` name instead of IP placeholder
+- fix(compose-dns): make `caked dns` block on the poll loop instead of a continuation
+- fix(dhcp): only accept Ethernet and protocol-255 leases, not reject them
+- fix(compose-dns): fail fast, not after a 10s retry, when the NAT gateway is not up
+- docs(compose): note DNS resolution is unavailable in a sandboxed build
+- feat(compose-dns): resolve every VM by name, make the domain configurable
+- fix(compose-dns): ensure the resolver is launched in every compose up path
+- fix(compose): address Copilot review on PR #125
+- feat(compose): DNS resolution between services on the NAT network
+- fix(compose): make `compose up` apply the file's definition to a registered project
+- docs(compose): sync wiki and CLAUDE.md with the review fixes and open items
+- fix(compose): stop mis-parsing or dropping compose input, and fix up/down/rm bookkeeping
+- fix(compose): map disk_format/ssh_authorized_key keys and sync docs
+- feat(compose): extract template to bundled compose-template.yml resource and add new VM extension fields
+- feat(compose): add user-settable package_update for cloud-init
+- feat(compose): add package_upgrade for full package upgrades via cloud-init
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
@@ -34,6 +34,18 @@
 <div class="lang-fr" style="display:none" markdown="1">
 
 # Notes de version
+
+## 2026-08-01
+
+### Ajouté
+- **PackerLite** : avec `--autoinstall`, après toute installation depuis un `.ipsw`, `caked` pilote désormais automatiquement le Setup Assistant macOS de façon totalement non interactive — plus besoin de cliquer manuellement dans la VM ni de dépendre du binaire `packer` externe et du plugin `packer-plugin-tart`. Pour macOS, le template à utiliser est résolu dans l'ordre : `--template` explicite → détection automatique de la version macOS depuis le nom du fichier IPSW → `--macos-version` (`monterey`, `ventura`, `sonoma`, `sequoia`, `tahoe`, `goldengate`) explicite → échec avec message d'erreur explicite si rien ne correspond. Cinq templates intégrés sont fournis (`monterey`, `ventura`, `sonoma`, `sequoia`, `tahoe`) ; voir la section [PackerLite](command-summary#packerlite-fr) du résumé des commandes.
+- **PackerLite pour Linux** : PackerLite pilote maintenant aussi le premier démarrage d'une VM Linux installée depuis une `.iso`, pour les distributions sans autoinstall natif (tout ce qui n'est pas Ubuntu) — nécessite `--autoinstall` **et** `--template` explicites, aucun template Linux n'étant fourni par défaut. L'assistant de création de VM de Caker.app propose désormais un sélecteur de fichier YAML de provisioning pour ces sources ISO.
+- **`provision <vm>`** : nouvelle commande pour relancer le provisioning PackerLite sur une VM déjà construite qui l'a sauté au moment du build — macOS (résolution automatique depuis la version/plateforme stockée, ou `--template`) comme Linux (idem, avec les cinq templates intégrés désormais fournis pour Fedora/CentOS Stream/RHEL/openSUSE/Debian). Disponible en local (`caked provision`, avec fenêtre visible pour suivre le déroulement) et à distance via `cakectl provision` (gRPC en flux continu, comme `build`/`launch` — le contenu du template est envoyé au serveur, pas seulement son chemin).
+- Nouvelles options `build`/`create`/`launch` : `--template <chemin>`, `--macos-version <version>`, `--var <clé=valeur>`.
+
+### Notes
+- Le compte créé pendant le provisioning utilise toujours les identifiants `--user`/`--password` du build — jamais une valeur déclarée dans le template — afin de garder une source de vérité unique.
+- Aucun template intégré n'existe encore pour `goldengate` (macOS 27) ni pour aucune distribution Linux ; fournissez le vôtre avec `--template` dans ces cas.
 
 ## 2026-06-20 (Résumé du log Git - main)
 
@@ -226,6 +238,18 @@ Copiez/collez ce bloc pour la prochaine mise à jour :
 <div class="lang-en" style="display:block" markdown="1">
 
 # Release Notes
+
+## 2026-08-01
+
+### Added
+- **PackerLite**: with `--autoinstall`, after any `.ipsw`-based build, `caked` now automatically drives macOS's Setup Assistant completely unattended — no more manually clicking through the VM, and no dependency on the external `packer` binary or the `packer-plugin-tart` plugin. For macOS, the template to use is resolved in order: an explicit `--template` → macOS version auto-detected from the IPSW filename → an explicit `--macos-version` (`monterey`, `ventura`, `sonoma`, `sequoia`, `tahoe`, `goldengate`) → failure with a clear error message if nothing matches. Five built-in templates ship out of the box (`monterey`, `ventura`, `sonoma`, `sequoia`, `tahoe`); see the [PackerLite](command-summary#packerlite) section of the command summary.
+- **PackerLite for Linux**: PackerLite now also drives the first boot of a Linux VM installed from an `.iso`, for distros without native autoinstall (anything other than Ubuntu) — requires both `--autoinstall` and an explicit `--template`, since no Linux template ships built in. Caker.app's VM creation wizard now offers a provisioning YAML file picker for these ISO sources.
+- **`provision <vm>`**: new command to re-run PackerLite provisioning against an already-built VM that skipped it at build time — macOS (auto-resolves from the stored version, or `--template`) as well as Linux (same, now with five built-in templates shipping for Fedora/CentOS Stream/RHEL/openSUSE/Debian). Available both locally (`caked provision`, with a visible window so you can watch it run) and remotely via `cakectl provision` (streaming gRPC, like `build`/`launch` — the template's content, not just its path, is sent to the server).
+- New `build`/`create`/`launch` options: `--template <path>`, `--macos-version <version>`, `--var <key=value>`.
+
+### Notes
+- The account provisioning creates always uses the build's `--user`/`--password` credentials — never a template-declared value — keeping a single source of truth.
+- There is no built-in template yet for `goldengate` (macOS 27) or for any Linux distro; provide your own with `--template` in those cases.
 
 ## 2026-06-20 (Git log summary - main)
 
