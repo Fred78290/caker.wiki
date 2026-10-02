@@ -1,9 +1,12 @@
-## 2026-10-01 (Git log summary - main)
+## 2026-10-02 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- Capture errno right after killPID in ComposeDNS.stopResolver
+- Hide the caked DNS menu items in sandboxed builds
+- Add Start/Stop caked DNS to the Service menu when no daemon is running
 - Activate sigintSrc before launching client
 - fix(compose-dns): log when the coordinator's poll loop stops
 - fix(compose-dns): write composeDnsPID when polling starts, not when the server binds
@@ -21,9 +24,6 @@
 - docs(compose): sync wiki and CLAUDE.md with the review fixes and open items
 - fix(compose): stop mis-parsing or dropping compose input, and fix up/down/rm bookkeeping
 - fix(compose): map disk_format/ssh_authorized_key keys and sync docs
-- feat(compose): extract template to bundled compose-template.yml resource and add new VM extension fields
-- feat(compose): add user-settable package_update for cloud-init
-- feat(compose): add package_upgrade for full package upgrades via cloud-init
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
