@@ -1,9 +1,22 @@
-## 2026-10-02 (Git log summary - main)
+## 2026-10-05 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- docs(sandbox): list the Compose DNS resolver as unavailable in the App Store build
+- refactor: move config assignment into saveConfiguration and restrict direct property access
+- fix: nil out virtualMachine reference on VM teardown
+- fix: tie VM surface capture scale factor to auto-reconfigure setting
+- fix: make VM display auto-reconfiguration configurable per VM
+- fix: swap default menu bar icon and dock icon visibility
+- fix: prefer Bundle.main over resource bundle when loading VMImages.json
+- fix: scale VM surface capture to logical points before rendering
+- Enhances the sudoers rule for the caked agent to include `SETENV:`, ensuring environment variables are preserved when the agent runs with elevated privileges.
+- fix: improve NAT network info reliability with default fallbacks
+- fix: synchronize GRPC stream termination
+- fix: declare weak properties as variables
+- fix: fall back to Bundle.main when loading compose-template.yml resource
 - Capture errno right after killPID in ComposeDNS.stopResolver
 - Hide the caked DNS menu items in sandboxed builds
 - Add Start/Stop caked DNS to the Service menu when no daemon is running
@@ -11,19 +24,6 @@
 - fix(compose-dns): log when the coordinator's poll loop stops
 - fix(compose-dns): write composeDnsPID when polling starts, not when the server binds
 - docs(compose-dns): sync docs with upstream commits, fix two small regressions
-- fix(compose-template): use DNS hostname and `myapp` name instead of IP placeholder
-- fix(compose-dns): make `caked dns` block on the poll loop instead of a continuation
-- fix(dhcp): only accept Ethernet and protocol-255 leases, not reject them
-- fix(compose-dns): fail fast, not after a 10s retry, when the NAT gateway is not up
-- docs(compose): note DNS resolution is unavailable in a sandboxed build
-- feat(compose-dns): resolve every VM by name, make the domain configurable
-- fix(compose-dns): ensure the resolver is launched in every compose up path
-- fix(compose): address Copilot review on PR #125
-- feat(compose): DNS resolution between services on the NAT network
-- fix(compose): make `compose up` apply the file's definition to a registered project
-- docs(compose): sync wiki and CLAUDE.md with the review fixes and open items
-- fix(compose): stop mis-parsing or dropping compose input, and fix up/down/rm bookkeeping
-- fix(compose): map disk_format/ssh_authorized_key keys and sync docs
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
