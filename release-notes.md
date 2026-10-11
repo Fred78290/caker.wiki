@@ -1,29 +1,29 @@
-## 2026-10-05 (Git log summary - main)
+## 2026-10-11 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- docs(sandbox): list the Compose DNS resolver as unavailable in the App Store build
-- refactor: move config assignment into saveConfiguration and restrict direct property access
-- fix: nil out virtualMachine reference on VM teardown
-- fix: tie VM surface capture scale factor to auto-reconfigure setting
-- fix: make VM display auto-reconfiguration configurable per VM
-- fix: swap default menu bar icon and dock icon visibility
-- fix: prefer Bundle.main over resource bundle when loading VMImages.json
-- fix: scale VM surface capture to logical points before rendering
-- Enhances the sudoers rule for the caked agent to include `SETENV:`, ensuring environment variables are preserved when the agent runs with elevated privileges.
-- fix: improve NAT network info reliability with default fallbacks
-- fix: synchronize GRPC stream termination
-- fix: declare weak properties as variables
-- fix: fall back to Bundle.main when loading compose-template.yml resource
-- Capture errno right after killPID in ComposeDNS.stopResolver
-- Hide the caked DNS menu items in sandboxed builds
-- Add Start/Stop caked DNS to the Service menu when no daemon is running
-- Activate sigintSrc before launching client
-- fix(compose-dns): log when the coordinator's poll loop stops
-- fix(compose-dns): write composeDnsPID when polling starts, not when the server binds
-- docs(compose-dns): sync docs with upstream commits, fix two small regressions
+- docs(wiki): link the IMDS and provisioning pages from the home page
+- docs: publish the IMDS and provisioning pages on the docs site
+- docs(wiki): drop the nonexistent -s short flag from compose rm
+- fix(cakerenv): apply the user and password fields when building a VM
+- docs(wiki): document the .cakerenv environment file
+- ci: fix release and App Store release pipelines
+- fix(caker): reset the New virtual machine wizard each time its window opens
+- feat(caker): present every sheet with glassedSheet, with Escape dismissal
+- feat(caker): add GlassedSheet for native AppKit sheet presentation
+- fix: complete x86_64 build without IPSW support
+- refactor: make IPSW image source arm64-only
+- fix(caker): match config file names from VMLocation instead of hardcoding them
+- fix(caker): ignore config file events caused by the document's own save
+- fix(caker): reload VM configuration when config.json/cake.json change on disk
+- ci: set BASE_VERSION per branch before computing release VERSION
+- ci: isolate Cake home and fix self-capture in build name handling
+- build: import all required signing certificate types into keychain
+- Use Authorization Services instead of osascript for privileged bootstrap
+- build: pin setup-homebrew action and rename appstore certificate secret
+- build: rename setup-appstore-keychain.sh to setup-keychain.sh
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
