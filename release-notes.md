@@ -4,6 +4,7 @@
 - See commit highlights below.
 
 ### Updated
+- fix(caked): hide relocate in the App Store build
 - feat(cakectl): list --alias ids from caked over gRPC
 - fix(config): give each CakedKeyConfig key its real default
 - docs(wiki): link the IMDS and provisioning pages from the home page
@@ -23,7 +24,6 @@
 - ci: set BASE_VERSION per branch before computing release VERSION
 - ci: isolate Cake home and fix self-capture in build name handling
 - build: import all required signing certificate types into keychain
-- Use Authorization Services instead of osascript for privileged bootstrap
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
