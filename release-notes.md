@@ -4,6 +4,7 @@
 - See commit highlights below.
 
 ### Updated
+- feat(webui): list the connected caked's image catalog in the create dialog
 - chore(resources): add Ubuntu 26.10 images and update macOS 27 IPSW entries
 - fix(service): skip starting Compose DNS if already running
 - fix(caked): hide relocate in the App Store build
@@ -23,7 +24,6 @@
 - refactor: make IPSW image source arm64-only
 - fix(caker): match config file names from VMLocation instead of hardcoding them
 - fix(caker): ignore config file events caused by the document's own save
-- fix(caker): reload VM configuration when config.json/cake.json change on disk
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
