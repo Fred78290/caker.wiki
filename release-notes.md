@@ -9,6 +9,7 @@
 - fix(service): skip starting Compose DNS if already running
 - fix(caked): hide relocate in the App Store build
 - feat(caker): list the connected caked's image catalog in the VM wizard
+- feat(caked,cakectl): add check-update to report new Caker releases
 - feat(cakectl): list --alias ids from caked over gRPC
 - fix(config): give each CakedKeyConfig key its real default
 - docs(wiki): link the IMDS and provisioning pages from the home page
@@ -23,7 +24,6 @@
 - fix: complete x86_64 build without IPSW support
 - refactor: make IPSW image source arm64-only
 - fix(caker): match config file names from VMLocation instead of hardcoding them
-- fix(caker): ignore config file events caused by the document's own save
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
