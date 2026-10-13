@@ -1,10 +1,13 @@
-## 2026-10-12 (Git log summary - main)
+## 2026-10-13 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- chore(resources): add Ubuntu 26.10 images and update macOS 27 IPSW entries
+- fix(service): skip starting Compose DNS if already running
 - fix(caked): hide relocate in the App Store build
+- feat(caker): list the connected caked's image catalog in the VM wizard
 - feat(cakectl): list --alias ids from caked over gRPC
 - fix(config): give each CakedKeyConfig key its real default
 - docs(wiki): link the IMDS and provisioning pages from the home page
@@ -21,9 +24,6 @@
 - fix(caker): match config file names from VMLocation instead of hardcoding them
 - fix(caker): ignore config file events caused by the document's own save
 - fix(caker): reload VM configuration when config.json/cake.json change on disk
-- ci: set BASE_VERSION per branch before computing release VERSION
-- ci: isolate Cake home and fix self-capture in build name handling
-- build: import all required signing certificate types into keychain
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
