@@ -1,9 +1,12 @@
-## 2026-10-17 (Git log summary - v1.0.3720)
+## 2026-10-17 (Git log summary - v1.0.3732)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- fix: include vncURL and screenSize when rendering VM info
+- chore: move App Store build artifacts under appstore/build/
+- fix(caker): don't force-unwrap the selected network in HomeView's detail pane
 - fix: lower min requirements for Ubuntu 26.10 Server images
 - fix(ui): widen VM wizard sheet to fit content
 - fix(ui): add horizontal padding to sidebar status icon
@@ -101,12 +104,9 @@
 - fix(compose-template): use DNS hostname and `myapp` name instead of IP placeholder
 - fix(compose-dns): make `caked dns` block on the poll loop instead of a continuation
 - fix(dhcp): only accept Ethernet and protocol-255 leases, not reject them
-- fix(compose-dns): fail fast, not after a 10s retry, when the NAT gateway is not up
-- docs(compose): note DNS resolution is unavailable in a sandboxed build
-- feat(compose-dns): resolve every VM by name, make the domain configurable
 
 ### Notes
-- Summary generated automatically from recent git commits on branch `v1.0.3720`.
+- Summary generated automatically from recent git commits on branch `v1.0.3732`.
 - Command used: `git log --no-merges --oneline -n 100 -- Sources wiki .github/workflows`.
 
 <!-- markdownlint-disable MD033 MD024 -->
