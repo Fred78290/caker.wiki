@@ -1,4 +1,4 @@
-## 2026-10-17 (Git log summary - v1.0.3715)
+## 2026-10-17 (Git log summary - v1.0.3720)
 
 ### Added
 - See commit highlights below.
@@ -106,7 +106,7 @@
 - feat(compose-dns): resolve every VM by name, make the domain configurable
 
 ### Notes
-- Summary generated automatically from recent git commits on branch `v1.0.3715`.
+- Summary generated automatically from recent git commits on branch `v1.0.3720`.
 - Command used: `git log --no-merges --oneline -n 100 -- Sources wiki .github/workflows`.
 
 <!-- markdownlint-disable MD033 MD024 -->
