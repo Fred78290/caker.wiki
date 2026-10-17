@@ -1,29 +1,29 @@
-## 2026-10-13 (Git log summary - main)
+## 2026-10-17 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- feat(webui): list the connected caked's image catalog in the create dialog
-- chore(resources): add Ubuntu 26.10 images and update macOS 27 IPSW entries
-- fix(service): skip starting Compose DNS if already running
-- fix(caked): hide relocate in the App Store build
-- feat(caker): list the connected caked's image catalog in the VM wizard
-- feat(caked,cakectl): add check-update to report new Caker releases
-- feat(cakectl): list --alias ids from caked over gRPC
-- fix(config): give each CakedKeyConfig key its real default
-- docs(wiki): link the IMDS and provisioning pages from the home page
-- docs: publish the IMDS and provisioning pages on the docs site
-- docs(wiki): drop the nonexistent -s short flag from compose rm
-- fix(cakerenv): apply the user and password fields when building a VM
-- docs(wiki): document the .cakerenv environment file
-- ci: fix release and App Store release pipelines
-- fix(caker): reset the New virtual machine wizard each time its window opens
-- feat(caker): present every sheet with glassedSheet, with Escape dismissal
-- feat(caker): add GlassedSheet for native AppKit sheet presentation
-- fix: complete x86_64 build without IPSW support
-- refactor: make IPSW image source arm64-only
-- fix(caker): match config file names from VMLocation instead of hardcoding them
+- fix(ui): widen VM wizard sheet to fit content
+- fix(ui): add horizontal padding to sidebar status icon
+- fix(vm): always show Cancel button in wizard footer
+- fix(vm): Correctly apply display scaling to VNC render layer
+- refactor(vm): remove dedicated scaling logic for OCR rendering
+- fix(packer): ignore IP address detection for OpenSUSE builds
+- fix(vm): log provisioning task cancellation for easier debugging
+- fix(packer): handle opensuse installer mode selection screen in boot command
+- fix(vm): Only enable automatic display refit in normal mode
+- fix(grpc): append the image name fields instead of renumbering
+- fix(dhcp): allow missing hostname when parsing DHCP leases
+- fix(packer): replace coordinate click with keyboard shortcut in opensuse boot command
+- fix(vm): always fall back to ARP lookup regardless of network type
+- fix(ui): constrain provisioned VM preview to configured display aspect ratio
+- fix(packer): match SupportedPlatform against full image URL
+- fix(ui): tighten spacing and field widths across VM settings detail views
+- fix(ui): fix sheet sizing for editable list edit views
+- fix(ui): use circular glass buttons for editable list controls
+- fix(ui): simplify sheet sync main thread dispatch
+- fix(vm): reduce VM wizard window height
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
