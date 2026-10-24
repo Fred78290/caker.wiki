@@ -4,6 +4,8 @@
 - See commit highlights below.
 
 ### Updated
+- feat: add `compose edit` to caked and cakectl
+- fix: rebuild the compose editor seed from the stored definition
 - fix: disable display refit for fixed-display Windows guests
 - docs: the French Windows ISO was checked
 - docs: any Windows language can be installed (the image's language is used)
@@ -22,8 +24,6 @@
 - docs: list the Windows provisioning variables in the command summary
 - feat: install a sound driver in Windows guests
 - fix: send guest audio to the host's output device
-- feat: choose the Windows display buffer size (16-256 MB) in the wizard
-- feat: carry windowsFrameSegmentMiB through the VirtualMachineConfiguration protocol and gRPC
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
