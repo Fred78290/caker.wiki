@@ -1,113 +1,33 @@
-## 2026-10-17 (Git log summary - v1.0.3732)
+## 2026-10-24 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- fix: include vncURL and screenSize when rendering VM info
-- chore: move App Store build artifacts under appstore/build/
-- fix(caker): don't force-unwrap the selected network in HomeView's detail pane
-- fix: lower min requirements for Ubuntu 26.10 Server images
-- fix(ui): widen VM wizard sheet to fit content
-- fix(ui): add horizontal padding to sidebar status icon
-- fix(vm): always show Cancel button in wizard footer
-- fix(vm): Correctly apply display scaling to VNC render layer
-- refactor(vm): remove dedicated scaling logic for OCR rendering
-- fix(packer): ignore IP address detection for OpenSUSE builds
-- fix(vm): log provisioning task cancellation for easier debugging
-- fix(packer): handle opensuse installer mode selection screen in boot command
-- fix(vm): Only enable automatic display refit in normal mode
-- fix(grpc): append the image name fields instead of renumbering
-- fix(dhcp): allow missing hostname when parsing DHCP leases
-- fix(packer): replace coordinate click with keyboard shortcut in opensuse boot command
-- fix(vm): always fall back to ARP lookup regardless of network type
-- fix(ui): constrain provisioned VM preview to configured display aspect ratio
-- fix(packer): match SupportedPlatform against full image URL
-- fix(ui): tighten spacing and field widths across VM settings detail views
-- fix(ui): fix sheet sizing for editable list edit views
-- fix(ui): use circular glass buttons for editable list controls
-- fix(ui): simplify sheet sync main thread dispatch
-- fix(vm): reduce VM wizard window height
-- fix(vm): disable scrolling in wizard content and drop dead code
-- fix(vm): clean up partial download file on cancellation
-- fix(vm): enlarge VM wizard window to fit content
-- feat(vm): add localized human-readable status labels for VMs
-- feat(images): add a name field to image metadata across gRPC and UI
-- fix(vm): default import picker to first VM and fix layout
-- fix(vm): guard against nil VM and track stopping state through completion
-- refactor(home): share VM context menu between grid and detail views
-- feat(about): add PackerLite feature row and tighten About window layout
-- fix(glass): correct glass effect availability check to macOS 26.0
-- fix(networks): give Start/Stop network buttons a bordered style
-- fix(compose): give the Compose sheet a sane ideal size, not its text's height
-- docs(wiki): check-update's JSON output is --json, not --format json
-- feat(webui): list the connected caked's image catalog in the create dialog
-- chore(resources): add Ubuntu 26.10 images and update macOS 27 IPSW entries
-- fix(service): skip starting Compose DNS if already running
-- fix(caked): hide relocate in the App Store build
-- feat(caker): list the connected caked's image catalog in the VM wizard
-- feat(caked,cakectl): add check-update to report new Caker releases
-- docs(wiki): service listen disables TLS with --disable-tls
-- feat(cakectl): list --alias ids from caked over gRPC
-- fix(cakectl): register `image pull` under its real name
-- docs(wiki): fix wrong command examples in the cheat sheet
-- fix(config): give each CakedKeyConfig key its real default
-- docs(wiki): link the IMDS and provisioning pages from the home page
-- docs: publish the IMDS and provisioning pages on the docs site
-- docs(wiki): drop the nonexistent -s short flag from compose rm
-- fix(cakerenv): apply the user and password fields when building a VM
-- docs(wiki): document the .cakerenv environment file
-- ci: fix release and App Store release pipelines
-- fix(caker): reset the New virtual machine wizard each time its window opens
-- feat(caker): present every sheet with glassedSheet, with Escape dismissal
-- feat(caker): add GlassedSheet for native AppKit sheet presentation
-- fix: complete x86_64 build without IPSW support
-- refactor: make IPSW image source arm64-only
-- fix(caker): match config file names from VMLocation instead of hardcoding them
-- fix(caker): ignore config file events caused by the document's own save
-- fix(caker): reload VM configuration when config.json/cake.json change on disk
-- ci: set BASE_VERSION per branch before computing release VERSION
-- ci: isolate Cake home and fix self-capture in build name handling
-- build: import all required signing certificate types into keychain
-- Use Authorization Services instead of osascript for privileged bootstrap
-- build: pin setup-homebrew action and rename appstore certificate secret
-- build: rename setup-appstore-keychain.sh to setup-keychain.sh
-- Fix scaling calculation for image size
-- fix: read OCR frame straight from the surface instead of rendering it
-- fix: render VM frames directly for OCR to avoid stray window/icon
-- fix: use let for immutable promise declaration
-- fix: fail finalPromise when VM start throws so headless vmrun doesn't hang
-- fix: avoid NSApplication run loop for headless VM commands
-- fix: force exit on second SIGINT if cancellation hangs
-- fix: render VM window offscreen to avoid dock icon and visible artifacts
-- fix: use NSApplication.shared instead of NSApp global throughout UI code
-- docs(sandbox): list the Compose DNS resolver as unavailable in the App Store build
-- refactor: move config assignment into saveConfiguration and restrict direct property access
-- fix: nil out virtualMachine reference on VM teardown
-- fix: tie VM surface capture scale factor to auto-reconfigure setting
-- fix: make VM display auto-reconfiguration configurable per VM
-- fix: swap default menu bar icon and dock icon visibility
-- fix: prefer Bundle.main over resource bundle when loading VMImages.json
-- fix: scale VM surface capture to logical points before rendering
-- Enhances the sudoers rule for the caked agent to include `SETENV:`, ensuring environment variables are preserved when the agent runs with elevated privileges.
-- fix: improve NAT network info reliability with default fallbacks
-- fix: synchronize GRPC stream termination
-- fix: declare weak properties as variables
-- fix: fall back to Bundle.main when loading compose-template.yml resource
-- Capture errno right after killPID in ComposeDNS.stopResolver
-- Hide the caked DNS menu items in sandboxed builds
-- Add Start/Stop caked DNS to the Service menu when no daemon is running
-- Activate sigintSrc before launching client
-- fix(compose-dns): log when the coordinator's poll loop stops
-- fix(compose-dns): write composeDnsPID when polling starts, not when the server binds
-- docs(compose-dns): sync docs with upstream commits, fix two small regressions
-- fix(compose-template): use DNS hostname and `myapp` name instead of IP placeholder
-- fix(compose-dns): make `caked dns` block on the poll loop instead of a continuation
-- fix(dhcp): only accept Ethernet and protocol-255 leases, not reject them
+- fix: disable display refit for fixed-display Windows guests
+- docs: the French Windows ISO was checked
+- docs: any Windows language can be installed (the image's language is used)
+- feat: fixed-display Windows guests hide the display size picker and always use 1024x768
+- feat: caked vnc, cakectl vnc and Caker's VNC view keep a stock-driver Windows window fixed
+- feat: the VM window of a Windows guest with the stock display driver is not resizable
+- feat: WINDOWS_WHQL_ONLY provisioning variable and wizard toggle (no sound, no display resizing)
+- feat: list Windows guests as unavailable in the sandboxed (App Store) build
+- feat: install or update the agent in a Windows guest (VMLocation.installAgent)
+- chore: bump CAKEAGENT_SNAPSHOT to e0dbef5c (one display for a Windows guest)
+- feat: WINDOWS_AUTOLOGON provisioning variable and wizard toggle for Windows guests
+- fix: keep a Windows guest's display width a multiple of 4 in the VM view
+- fix: run the Windows agent without async preemption on every x64 guest
+- fix: set testIgnoreEntitlementChecks right before validate()
+- fix: call the explicit setter for _testIgnoreEntitlementChecks
+- docs: list the Windows provisioning variables in the command summary
+- feat: install a sound driver in Windows guests
+- fix: send guest audio to the host's output device
+- feat: choose the Windows display buffer size (16-256 MB) in the wizard
+- feat: carry windowsFrameSegmentMiB through the VirtualMachineConfiguration protocol and gRPC
 
 ### Notes
-- Summary generated automatically from recent git commits on branch `v1.0.3732`.
-- Command used: `git log --no-merges --oneline -n 100 -- Sources wiki .github/workflows`.
+- Summary generated automatically from recent git commits on branch `main`.
+- Command used: `git log --no-merges --oneline -n 20 -- Sources wiki .github/workflows`.
 
 <!-- markdownlint-disable MD033 MD024 -->
 
