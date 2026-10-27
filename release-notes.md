@@ -1,9 +1,22 @@
-## 2026-10-25 (Git log summary - main)
+## 2026-10-27 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- feat: rebuild the Windows GPU driver on upstream master
+- docs: clarify Windows GPU driver embedded summary scope
+- feat: the Windows GPU driver's frame segment is 64 MiB
+- feat: Windows GPU driver keeps the framebuffer when the scanout disable isn't confirmed
+- feat: Windows GPU driver waits for the scanout to be disabled before destroying the framebuffer
+- feat: rebuild the Windows GPU driver with the scanout disabled before a framebuffer is destroyed
+- Apply remaining changes
+- Update comment for thread safety in setBusy method
+- compose: replace AsyncButton busy tracking with per-action state and inline spinners
+- compose: forget deleted VM documents after deleting a project in .app mode
+- compose: wait for VMs to stop before rm deletes them
+- compose: refresh row counter and disable row buttons while busy
+- fix: prevent duplicate compose actions with AsyncButton state tracking
 - compose: fix by-name start comments/docs
 - compose: persist registry state after a by-name up
 - docs: document compose -n/--name, ComposeOptions and by-name up
@@ -11,19 +24,6 @@
 - ci: pin docs deploy job to ubuntu-24.04
 - feat: handle asif disk format and OS metadata for applevz Multipass imports
 - fix: use correct multipass setting key "local.driver"
-- Trim whitespace and newlines from stdout output
-- feat: support importing Multipass VMs using the applevz driver
-- feat: add `compose edit` to caked and cakectl
-- fix: rebuild the compose editor seed from the stored definition
-- fix: disable display refit for fixed-display Windows guests
-- docs: the French Windows ISO was checked
-- docs: any Windows language can be installed (the image's language is used)
-- feat: fixed-display Windows guests hide the display size picker and always use 1024x768
-- feat: caked vnc, cakectl vnc and Caker's VNC view keep a stock-driver Windows window fixed
-- feat: the VM window of a Windows guest with the stock display driver is not resizable
-- feat: WINDOWS_WHQL_ONLY provisioning variable and wizard toggle (no sound, no display resizing)
-- feat: list Windows guests as unavailable in the sandboxed (App Store) build
-- feat: install or update the agent in a Windows guest (VMLocation.installAgent)
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
