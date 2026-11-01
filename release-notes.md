@@ -1,29 +1,29 @@
-## 2026-10-27 (Git log summary - main)
+## 2026-11-01 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- feat: rebuild the Windows GPU driver on upstream master
-- docs: clarify Windows GPU driver embedded summary scope
-- feat: the Windows GPU driver's frame segment is 64 MiB
-- feat: Windows GPU driver keeps the framebuffer when the scanout disable isn't confirmed
-- feat: Windows GPU driver waits for the scanout to be disabled before destroying the framebuffer
-- feat: rebuild the Windows GPU driver with the scanout disabled before a framebuffer is destroyed
-- Apply remaining changes
-- Update comment for thread safety in setBusy method
-- compose: replace AsyncButton busy tracking with per-action state and inline spinners
-- compose: forget deleted VM documents after deleting a project in .app mode
-- compose: wait for VMs to stop before rm deletes them
-- compose: refresh row counter and disable row buttons while busy
-- fix: prevent duplicate compose actions with AsyncButton state tracking
-- compose: fix by-name start comments/docs
-- compose: persist registry state after a by-name up
-- docs: document compose -n/--name, ComposeOptions and by-name up
-- compose: start a registered project by name, share options in ComposeOptions
-- ci: pin docs deploy job to ubuntu-24.04
-- feat: handle asif disk format and OS metadata for applevz Multipass imports
-- fix: use correct multipass setting key "local.driver"
+- fix: configure compose DNS for wicked on openSUSE/SLES in both installers
+- fix: knoppix typo, Kickstart agent certs encoding, retry Gentoo manifest on failure
+- docs: notify that SELinux is disabled on every distro, cloud image or ISO
+- fix: use the standard distfiles host for the Gentoo arm64 manifest
+- chore: drop per-distro SELinux/zypper cakeagent setup from PackerLite templates
+- feat: resolve the latest Gentoo cloud image from its manifest
+- fix: restart DNS coordinator when SIGUSR2 reconfigures the network
+- chore: drop macOS 27.2 beta3 ipsw and bump macos27 to the final 27.2 release
+- fix: address CodeRabbit review on the default network and compose DNS
+- style: indent heredocs in cloudinit-install-cakeagent.sh for readability
+- refactor: extract ssh-install-cakeagent script into a bundled resource
+- fix: fall back to last known runningIP when resolving compose DNS address
+- fix: register DUID-identified guests (Alpine, Gentoo) in the compose DNS
+- fix: consolidate duplicate SELinux config checks in cakeagent install script
+- fix: lowercase Gentoo image id to match other VMImages entries
+- fix: remove stray leftover line at end of cakeagent install script
+- fix: route compose DNS through NetworkManager on openSUSE cloud images
+- fix: ship the cakeagent install script under its real name in caked.app
+- refactor: extract install-cakeagent script into an external resource file with override support
+- refactor: drop unused coordinatorTask variable in Networks command
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
