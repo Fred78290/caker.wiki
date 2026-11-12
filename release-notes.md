@@ -1,29 +1,29 @@
-## 2026-11-01 (Git log summary - main)
+## 2026-11-12 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- fix: configure compose DNS for wicked on openSUSE/SLES in both installers
-- fix: knoppix typo, Kickstart agent certs encoding, retry Gentoo manifest on failure
-- docs: notify that SELinux is disabled on every distro, cloud image or ISO
-- fix: use the standard distfiles host for the Gentoo arm64 manifest
-- chore: drop per-distro SELinux/zypper cakeagent setup from PackerLite templates
-- feat: resolve the latest Gentoo cloud image from its manifest
-- fix: restart DNS coordinator when SIGUSR2 reconfigures the network
-- chore: drop macOS 27.2 beta3 ipsw and bump macos27 to the final 27.2 release
-- fix: address CodeRabbit review on the default network and compose DNS
-- style: indent heredocs in cloudinit-install-cakeagent.sh for readability
-- refactor: extract ssh-install-cakeagent script into a bundled resource
-- fix: fall back to last known runningIP when resolving compose DNS address
-- fix: register DUID-identified guests (Alpine, Gentoo) in the compose DNS
-- fix: consolidate duplicate SELinux config checks in cakeagent install script
-- fix: lowercase Gentoo image id to match other VMImages entries
-- fix: remove stray leftover line at end of cakeagent install script
-- fix: route compose DNS through NetworkManager on openSUSE cloud images
-- fix: ship the cakeagent install script under its real name in caked.app
-- refactor: extract install-cakeagent script into an external resource file with override support
-- refactor: drop unused coordinatorTask variable in Networks command
+- fix: log helper-started networks to their own net.log
+- chore: propagate log level to forked caked and helper processes
+- docs: reflect BECOME_PARANOID gating of PID directory pinning
+- chore: whitespace cleanup
+- chore: only set TART_HOME env var in DEBUG builds
+- chore: gate symlink-safe PID handling behind BECOME_PARANOID
+- feat: add `authorization check-connectivity` command to verify the privileged helper is reachable
+- fix: honor the internal DHCP setting in the root network process and guard the caker authorization command
+- fix: fall back to launching the app when Root parsing fails or exits cleanly
+- feat: honor CAKED_VMNET_NATIVE=0 to force the socket-based vmnet backend
+- feat: run privileged helper (un)registration from the Caker app, not caked
+- docs: document the opt-in helper and DHCP server flags and the pinned PID directory
+- refactor: declare sharedFileDescriptors before the vmrun arguments array
+- fix: pass "networks run" subcommand to the spawned caked process
+- fix: give foreground start mode its own stdio handling instead of attach's pipes
+- fix: stop double-incrementing the vmnet DHCP start address
+- fix: honor CAKED_VMNET_NATIVE override outside of DEBUG builds too
+- feat: gate authorization helper source behind USE_AUTHORIZATION_HELPER
+- fix: don't block forked network start on the existence check
+- feat: add CLI command to enable/disable the authorization helper
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
