@@ -4,6 +4,14 @@
 - See commit highlights below.
 
 ### Updated
+- fix: read credentials raw in the library templates that sourced /etc/environment
+- fix: fail fast in the garage bootstrap and read nextcloud credentials raw
+- fix: verify downloaded binaries and pin the Vaultwarden image in the new templates
+- feat: add self-hosted app templates to the compose library
+- Move Developer Tools section below Authorization helper registration
+- fix: report privileged helper registration failures in settings
+- Refactor uninstall logic to check success before setting key
+- feat: settings toggles for the privileged helper and opening Caker at login
 - fix: update ubuntu-dev library-summary to match its 26.04 image bump
 - style: drop unnecessary quotes in compose library YAML templates
 - fix: the internal DHCP server follows its network's bridge
@@ -16,14 +24,6 @@
 - feat: forward ports to the host in docker-host, k3s and ubuntu-dev templates
 - feat: compose template library (CLI + Caker GUI)
 - chore: localize cake home connectivity check message
-- fix: correct typo in isIMDSNetwork property check
-- Refactor network check to include mode comparison
-- fix: remove duplicate imdsMacAddress assignment in CakeConfig init
-- fix: avoid duplicate IMDS NIC and missing MAC on config duplication
-- refactor: attach the IMDS NIC through qualifiedNetworks
-- chore: lower agent failure log level to trace during VM IP polling
-- fix: use qualified networks when starting network services
-- refactor: pass a validated network config to the helper's runNetwork
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
