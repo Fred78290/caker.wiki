@@ -4,6 +4,8 @@
 - See commit highlights below.
 
 ### Updated
+- fix: address review of the lab templates
+- feat: add lab templates to the compose library
 - fix: read credentials raw in the library templates that sourced /etc/environment
 - fix: fail fast in the garage bootstrap and read nextcloud credentials raw
 - fix: verify downloaded binaries and pin the Vaultwarden image in the new templates
@@ -22,8 +24,6 @@
 - docs: document the compose library host forwards and the Docker socket
 - feat: forward the Docker socket of the docker-host template to ~/.docker/run
 - feat: forward ports to the host in docker-host, k3s and ubuntu-dev templates
-- feat: compose template library (CLI + Caker GUI)
-- chore: localize cake home connectivity check message
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
