@@ -1,29 +1,29 @@
-## 2026-11-12 (Git log summary - main)
+## 2026-11-14 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- fix: log helper-started networks to their own net.log
-- chore: propagate log level to forked caked and helper processes
-- docs: reflect BECOME_PARANOID gating of PID directory pinning
-- chore: whitespace cleanup
-- chore: only set TART_HOME env var in DEBUG builds
-- chore: gate symlink-safe PID handling behind BECOME_PARANOID
-- feat: add `authorization check-connectivity` command to verify the privileged helper is reachable
-- fix: honor the internal DHCP setting in the root network process and guard the caker authorization command
-- fix: fall back to launching the app when Root parsing fails or exits cleanly
-- feat: honor CAKED_VMNET_NATIVE=0 to force the socket-based vmnet backend
-- feat: run privileged helper (un)registration from the Caker app, not caked
-- docs: document the opt-in helper and DHCP server flags and the pinned PID directory
-- refactor: declare sharedFileDescriptors before the vmrun arguments array
-- fix: pass "networks run" subcommand to the spawned caked process
-- fix: give foreground start mode its own stdio handling instead of attach's pipes
-- fix: stop double-incrementing the vmnet DHCP start address
-- fix: honor CAKED_VMNET_NATIVE override outside of DEBUG builds too
-- feat: gate authorization helper source behind USE_AUTHORIZATION_HELPER
-- fix: don't block forked network start on the existence check
-- feat: add CLI command to enable/disable the authorization helper
+- fix: update ubuntu-dev library-summary to match its 26.04 image bump
+- style: drop unnecessary quotes in compose library YAML templates
+- fix: the internal DHCP server follows its network's bridge
+- fix: drop IPv6 wildcard from the redis template's bind directive
+- fix: simplify the k3s installer download in the compose library template
+- Wrap onUse call in DispatchQueue.main.async
+- feat: compose library as one editable .yml file per template
+- docs: document the compose library host forwards and the Docker socket
+- feat: forward the Docker socket of the docker-host template to ~/.docker/run
+- feat: forward ports to the host in docker-host, k3s and ubuntu-dev templates
+- feat: compose template library (CLI + Caker GUI)
+- chore: localize cake home connectivity check message
+- fix: correct typo in isIMDSNetwork property check
+- Refactor network check to include mode comparison
+- fix: remove duplicate imdsMacAddress assignment in CakeConfig init
+- fix: avoid duplicate IMDS NIC and missing MAC on config duplication
+- refactor: attach the IMDS NIC through qualifiedNetworks
+- chore: lower agent failure log level to trace during VM IP polling
+- fix: use qualified networks when starting network services
+- refactor: pass a validated network config to the helper's runNetwork
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
