@@ -1,9 +1,19 @@
-## 2026-11-14 (Git log summary - main)
+## 2026-11-15 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- fix: resolve and validate image aliases before any VM build decisions
+- fix: escape MYSQL_DATABASE as a quoted identifier in lemp-alpine init SQL
+- feat: HUP init after commenting out the Alpine serial getty
+- feat: also comment out the ttyS0 serial getty in Alpine x86_64 images
+- feat: comment out the ttyAMA0 getty in Alpine cloud images' inittab
+- docs: Alpine compose templates use alias:alpine324 (images:alpine has no cloud-init)
+- refactor: use alpine324 alias in compose library templates
+- feat: compose image can name a VMImages.json alias with the alias: prefix
+- fix: escape credentials and share them properly in Alpine compose templates
+- feat: compose library on Ubuntu 26.04, with Alpine 3.24 counterparts
 - fix: address review of the lab templates
 - feat: add lab templates to the compose library
 - fix: read credentials raw in the library templates that sourced /etc/environment
@@ -14,16 +24,6 @@
 - fix: report privileged helper registration failures in settings
 - Refactor uninstall logic to check success before setting key
 - feat: settings toggles for the privileged helper and opening Caker at login
-- fix: update ubuntu-dev library-summary to match its 26.04 image bump
-- style: drop unnecessary quotes in compose library YAML templates
-- fix: the internal DHCP server follows its network's bridge
-- fix: drop IPv6 wildcard from the redis template's bind directive
-- fix: simplify the k3s installer download in the compose library template
-- Wrap onUse call in DispatchQueue.main.async
-- feat: compose library as one editable .yml file per template
-- docs: document the compose library host forwards and the Docker socket
-- feat: forward the Docker socket of the docker-host template to ~/.docker/run
-- feat: forward ports to the host in docker-host, k3s and ubuntu-dev templates
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
