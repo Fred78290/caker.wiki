@@ -4,6 +4,15 @@
 - See commit highlights below.
 
 ### Updated
+- fix(cakectl): treat provisioning VMs as running in agent version
+- fix: treat an unreported agent version as unknown, not our own build's version
+- fix: stop relying on the agent to diagnose a broken agent
+- feat: report the installer's agent version so `agent version` compares against the right build
+- feat: add `agent version|install|update` to caked and cakectl
+- fix(caked): use pid file to detect an already running network on run
+- fix(caked): use isCakedRunning for networks restart validation
+- fix(caked): use pid file to detect a running network on delete
+- fix(caked): check network pid file to detect running state
 - Update discussion text for exec user option
 - Fix frame syntax in MainApp.swift
 - chore(cakeagent): bump CAKEAGENT_VERSION to v1.0.340 for protocol 5
@@ -15,15 +24,6 @@
 - fix(seamless): don't follow guest frames answering a resize we sent
 - fix(seamless): reconcile agent monitoring on document init too
 - fix(seamless): reject custom sockets conflicting with the seamless port
-- fix(seamless): avoid logging error for expected cancellation after agent exit
-- fix(seamless): propagate agent exit status instead of plain cancellation
-- fix(seamless): bound agent install and probe commands with deadlines
-- chore(seamless): bump cakeagent to v1.0.336
-- fix(seamless): document launcher availability and Xwayland auto-install for existing VMs
-- fix(seamless): document clipboard as limited to text, HTML, images and PDF
-- fix(seamless): sync clipboard only from the manager owning the key window
-- fix(seamless): forward clipboard write when host has extra stale types
-- fix(seamless): use clearContents' generation instead of re-reading changeCount
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
