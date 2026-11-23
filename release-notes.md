@@ -1,29 +1,29 @@
-## 2026-11-15 (Git log summary - main)
+## 2026-11-23 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- fix: resolve and validate image aliases before any VM build decisions
-- fix: escape MYSQL_DATABASE as a quoted identifier in lemp-alpine init SQL
-- feat: HUP init after commenting out the Alpine serial getty
-- feat: also comment out the ttyS0 serial getty in Alpine x86_64 images
-- feat: comment out the ttyAMA0 getty in Alpine cloud images' inittab
-- docs: Alpine compose templates use alias:alpine324 (images:alpine has no cloud-init)
-- refactor: use alpine324 alias in compose library templates
-- feat: compose image can name a VMImages.json alias with the alias: prefix
-- fix: escape credentials and share them properly in Alpine compose templates
-- feat: compose library on Ubuntu 26.04, with Alpine 3.24 counterparts
-- fix: address review of the lab templates
-- feat: add lab templates to the compose library
-- fix: read credentials raw in the library templates that sourced /etc/environment
-- fix: fail fast in the garage bootstrap and read nextcloud credentials raw
-- fix: verify downloaded binaries and pin the Vaultwarden image in the new templates
-- feat: add self-hosted app templates to the compose library
-- Move Developer Tools section below Authorization helper registration
-- fix: report privileged helper registration failures in settings
-- Refactor uninstall logic to check success before setting key
-- feat: settings toggles for the privileged helper and opening Caker at login
+- Update discussion text for exec user option
+- Fix frame syntax in MainApp.swift
+- chore(cakeagent): bump CAKEAGENT_VERSION to v1.0.340 for protocol 5
+- feat(seamless): send the viewer's keyboard layout to the guest (protocol 5)
+- fix(cakeagent): remove macOS daemon before reinstalling to avoid "already installed"
+- fix(seamless): don't tear down VM still running after a failed stop
+- fix(seamless): serialize start() and stop() to avoid leaked listener
+- fix(seamless): guard clipboard sync against a pasteboard owner change mid-read
+- fix(seamless): don't follow guest frames answering a resize we sent
+- fix(seamless): reconcile agent monitoring on document init too
+- fix(seamless): reject custom sockets conflicting with the seamless port
+- fix(seamless): avoid logging error for expected cancellation after agent exit
+- fix(seamless): propagate agent exit status instead of plain cancellation
+- fix(seamless): bound agent install and probe commands with deadlines
+- chore(seamless): bump cakeagent to v1.0.336
+- fix(seamless): document launcher availability and Xwayland auto-install for existing VMs
+- fix(seamless): document clipboard as limited to text, HTML, images and PDF
+- fix(seamless): sync clipboard only from the manager owning the key window
+- fix(seamless): forward clipboard write when host has extra stale types
+- fix(seamless): use clearContents' generation instead of re-reading changeCount
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
