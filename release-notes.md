@@ -1,9 +1,22 @@
-## 2026-11-23 (Git log summary - main)
+## 2026-11-24 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- fix(seamless): rank a TIFF converted to PNG as an image, ahead of audio and video
+- docs(seamless): the clipboard now shares audio, video and any MIME type
+- feat(seamless): share any clipboard MIME type with the guest, audio and video included
+- feat(auth): add command aliases for authorization subcommands
+- fix(packerlite): improve GRUB detection and debian installer automation
+- fix(cakeagent): use POSIX-compliant base64 flag in install script
+- fix(vm): don't clobber in-flight agent install state
+- fix(dhcp): match leases by MAC suffix, always read system lease file
+- fix(dhcp): collect keys before removing leases in commit
+- fix(dhcp): keep a machine's address across client identifiers, allocate round-robin
+- fix(caked): downgrade closed socket not found warning to debug trace
+- fix(caked): downgrade vsock connection failure log to trace
+- fix(grpc): include agent version in VM info reply
 - fix(cakectl): treat provisioning VMs as running in agent version
 - fix: treat an unreported agent version as unknown, not our own build's version
 - fix: stop relying on the agent to diagnose a broken agent
@@ -11,19 +24,6 @@
 - feat: add `agent version|install|update` to caked and cakectl
 - fix(caked): use pid file to detect an already running network on run
 - fix(caked): use isCakedRunning for networks restart validation
-- fix(caked): use pid file to detect a running network on delete
-- fix(caked): check network pid file to detect running state
-- Update discussion text for exec user option
-- Fix frame syntax in MainApp.swift
-- chore(cakeagent): bump CAKEAGENT_VERSION to v1.0.340 for protocol 5
-- feat(seamless): send the viewer's keyboard layout to the guest (protocol 5)
-- fix(cakeagent): remove macOS daemon before reinstalling to avoid "already installed"
-- fix(seamless): don't tear down VM still running after a failed stop
-- fix(seamless): serialize start() and stop() to avoid leaked listener
-- fix(seamless): guard clipboard sync against a pasteboard owner change mid-read
-- fix(seamless): don't follow guest frames answering a resize we sent
-- fix(seamless): reconcile agent monitoring on document init too
-- fix(seamless): reject custom sockets conflicting with the seamless port
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
