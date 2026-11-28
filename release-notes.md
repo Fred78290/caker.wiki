@@ -1,29 +1,29 @@
-## 2026-11-24 (Git log summary - main)
+## 2026-11-28 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- fix(seamless): rank a TIFF converted to PNG as an image, ahead of audio and video
-- docs(seamless): the clipboard now shares audio, video and any MIME type
-- feat(seamless): share any clipboard MIME type with the guest, audio and video included
-- feat(auth): add command aliases for authorization subcommands
-- fix(packerlite): improve GRUB detection and debian installer automation
-- fix(cakeagent): use POSIX-compliant base64 flag in install script
-- fix(vm): don't clobber in-flight agent install state
-- fix(dhcp): match leases by MAC suffix, always read system lease file
-- fix(dhcp): collect keys before removing leases in commit
-- fix(dhcp): keep a machine's address across client identifiers, allocate round-robin
-- fix(caked): downgrade closed socket not found warning to debug trace
-- fix(caked): downgrade vsock connection failure log to trace
-- fix(grpc): include agent version in VM info reply
-- fix(cakectl): treat provisioning VMs as running in agent version
-- fix: treat an unreported agent version as unknown, not our own build's version
-- fix: stop relying on the agent to diagnose a broken agent
-- feat: report the installer's agent version so `agent version` compares against the right build
-- feat: add `agent version|install|update` to caked and cakectl
-- fix(caked): use pid file to detect an already running network on run
-- fix(caked): use isCakedRunning for networks restart validation
+- fix: cancel provision through caked, and stop downloads on cancel
+- fix(cakectl): mark Provisionner @unchecked Sendable
+- fix(cakectl): give push's CancelTask attempts 30 s too
+- fix: give CancelTask attempts 30 s for long tasks
+- fix(cakectl): exit with status 130 when a task is cancelled with Ctrl-C
+- fix: address second review of the cancellable temporary VM operations
+- fix(caked): say that a Ctrl-C cancel is under way
+- fix(cakectl): say that a Ctrl-C cancel is under way
+- fix(caker): center Cancel button in wait window
+- fix(cakectl): retry Ctrl-C cancel of build, launch and provision until registered
+- fix: address review of the cancellable temporary VM operations
+- feat: cancel duplicate, template create and push, with a wait window in Caker
+- fix(caker): keep the VNC viewer connected while a VM restarts
+- fix: address CodeRabbit review of the restart state
+- fix: lock the usage watcher's state in the status stream
+- fix: report and follow the restarting state of a VM
+- fix: apply CodeRabbit auto-fixes
+- fix(cakectl): let Ctrl-C stop agent version|install|update
+- fix(seamless): answer a gone process with exit status 0
+- Clarify error handling in processIdentity documentation
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
