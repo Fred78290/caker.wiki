@@ -1,9 +1,21 @@
-## 2026-11-28 (Git log summary - main)
+## 2026-11-29 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- fix(compose): address review of custom compose libraries
+- feat(compose): custom compose libraries with add/edit/delete of templates
+- fix(tests): repair the three tests that failed in the release run
+- fix: wait for the temporary vmrun process, not only its PID file
+- fix(caker): fit the network list under the default interface section
+- fix(caker): show an edit header when editing a list item
+- fix(caker): network attachment MAC field and edit validation
+- feat(caker): edit the default MAC address in VM settings
+- fix: apply CodeRabbit auto-fixes
+- fix: always try the home SSH key before the password when installing the agent
+- docs: the sandboxed service runs the child process too
+- feat(caked): run provision, template create and duplicate in a child process
 - fix: cancel provision through caked, and stop downloads on cancel
 - fix(cakectl): mark Provisionner @unchecked Sendable
 - fix(cakectl): give push's CancelTask attempts 30 s too
@@ -12,18 +24,6 @@
 - fix: address second review of the cancellable temporary VM operations
 - fix(caked): say that a Ctrl-C cancel is under way
 - fix(cakectl): say that a Ctrl-C cancel is under way
-- fix(caker): center Cancel button in wait window
-- fix(cakectl): retry Ctrl-C cancel of build, launch and provision until registered
-- fix: address review of the cancellable temporary VM operations
-- feat: cancel duplicate, template create and push, with a wait window in Caker
-- fix(caker): keep the VNC viewer connected while a VM restarts
-- fix: address CodeRabbit review of the restart state
-- fix: lock the usage watcher's state in the status stream
-- fix: report and follow the restarting state of a VM
-- fix: apply CodeRabbit auto-fixes
-- fix(cakectl): let Ctrl-C stop agent version|install|update
-- fix(seamless): answer a gone process with exit status 0
-- Clarify error handling in processIdentity documentation
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
