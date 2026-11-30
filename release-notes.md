@@ -1,9 +1,20 @@
-## 2026-11-29 (Git log summary - main)
+## 2026-11-30 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- fix: apply CodeRabbit review fixes
+- fix: require a password for every ISO/IPSW install, local paths included
+- feat: bound and cancel SSH work with Shout's session timeout and perform
+- fix: only require the password for autoinstall, bound every SSH login
+- fix: require a password for ISO installs and bound SSH auth with a timeout
+- fix: a forked network no longer holds its starter's output open
+- fix(ci): unblock the swift tests on the self-hosted runner
+- ci: run the tests against the binaries the workflow built
+- fix(caked): create Network.framework's implicit context at start
+- ci: build and test every push to main
+- test(ci): run the swift tests on their own default network
 - fix(compose): address review of custom compose libraries
 - feat(compose): custom compose libraries with add/edit/delete of templates
 - fix(tests): repair the three tests that failed in the release run
@@ -13,17 +24,6 @@
 - fix(caker): network attachment MAC field and edit validation
 - feat(caker): edit the default MAC address in VM settings
 - fix: apply CodeRabbit auto-fixes
-- fix: always try the home SSH key before the password when installing the agent
-- docs: the sandboxed service runs the child process too
-- feat(caked): run provision, template create and duplicate in a child process
-- fix: cancel provision through caked, and stop downloads on cancel
-- fix(cakectl): mark Provisionner @unchecked Sendable
-- fix(cakectl): give push's CancelTask attempts 30 s too
-- fix: give CancelTask attempts 30 s for long tasks
-- fix(cakectl): exit with status 130 when a task is cancelled with Ctrl-C
-- fix: address second review of the cancellable temporary VM operations
-- fix(caked): say that a Ctrl-C cancel is under way
-- fix(cakectl): say that a Ctrl-C cancel is under way
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
