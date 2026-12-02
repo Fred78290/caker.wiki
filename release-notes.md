@@ -1,29 +1,29 @@
-## 2026-11-30 (Git log summary - main)
+## 2026-12-02 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- fix: serve the whole TLS certificate chain and refuse an empty PEM file
+- fix: reject auth delete requests without a certificate name
+- fix(agent): a failed download is never installed as the agent
+- fix(agent): download before stopping the agent, and only when the version changes
+- fix(agent): check icacls, hold the delayed-start task during a Windows update
+- fix(agent): keep one ACL restriction and the %% fix after merging review edits
+- fix(agent): harden the Windows certificate update after review
+- Set permissions for certificate directory
+- Fix string manipulation in certificate comparison
+- fix(agent): reinstall the guest agent when its certificates differ from the host's
+- fix: harden client certificate locking and clarify CA documentation
+- fix: address review of the gRPC client certificate commands
+- feat: issue gRPC client certificates with caked/cakectl auth
+- fix: apply CodeRabbit review fixes to GCD updater start/stop
+- fix: keep VM update streams alive and replay screenshots to new GCD clients
 - fix: apply CodeRabbit review fixes
 - fix: require a password for every ISO/IPSW install, local paths included
 - feat: bound and cancel SSH work with Shout's session timeout and perform
 - fix: only require the password for autoinstall, bound every SSH login
 - fix: require a password for ISO installs and bound SSH auth with a timeout
-- fix: a forked network no longer holds its starter's output open
-- fix(ci): unblock the swift tests on the self-hosted runner
-- ci: run the tests against the binaries the workflow built
-- fix(caked): create Network.framework's implicit context at start
-- ci: build and test every push to main
-- test(ci): run the swift tests on their own default network
-- fix(compose): address review of custom compose libraries
-- feat(compose): custom compose libraries with add/edit/delete of templates
-- fix(tests): repair the three tests that failed in the release run
-- fix: wait for the temporary vmrun process, not only its PID file
-- fix(caker): fit the network list under the default interface section
-- fix(caker): show an edit header when editing a list item
-- fix(caker): network attachment MAC field and edit validation
-- feat(caker): edit the default MAC address in VM settings
-- fix: apply CodeRabbit auto-fixes
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
