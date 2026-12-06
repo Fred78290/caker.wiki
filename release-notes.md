@@ -1,29 +1,29 @@
-## 2026-12-02 (Git log summary - main)
+## 2026-12-06 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- fix: serve the whole TLS certificate chain and refuse an empty PEM file
-- fix: reject auth delete requests without a certificate name
-- fix(agent): a failed download is never installed as the agent
-- fix(agent): download before stopping the agent, and only when the version changes
-- fix(agent): check icacls, hold the delayed-start task during a Windows update
-- fix(agent): keep one ACL restriction and the %% fix after merging review edits
-- fix(agent): harden the Windows certificate update after review
-- Set permissions for certificate directory
-- Fix string manipulation in certificate comparison
-- fix(agent): reinstall the guest agent when its certificates differ from the host's
-- fix: harden client certificate locking and clarify CA documentation
-- fix: address review of the gRPC client certificate commands
-- feat: issue gRPC client certificates with caked/cakectl auth
-- fix: apply CodeRabbit review fixes to GCD updater start/stop
-- fix: keep VM update streams alive and replay screenshots to new GCD clients
-- fix: apply CodeRabbit review fixes
-- fix: require a password for every ISO/IPSW install, local paths included
-- feat: bound and cancel SSH work with Shout's session timeout and perform
-- fix: only require the password for autoinstall, bound every SSH login
-- fix: require a password for ISO installs and bound SSH auth with a timeout
+- Fix cache extension and TLS server verification
+- fix(vmnet): address the CodeRabbit review of the control server reload
+- fix(vmnet): a running network follows regenerated agent certificates
+- fix(images): mark a remote image as cached only by its exact fingerprint and disk
+- fix(webui): address the CodeRabbit review of the responsive layout and console keyboard
+- docs: web UI features (wiki), iOS version build phase (CLAUDE.md)
+- fix(webui): keep unsaved settings edits, disable Stop for a network in use
+- fix(webui): reliably show the VM while provisioning
+- feat(webui): follow PackerLite provisioning in the New Instance dialog
+- feat(webui): edit networks
+- feat(webui): delete networks
+- feat(webui): start and stop networks
+- feat(webui): network creation
+- feat(webui): PackerLite options and host capabilities
+- feat: REST API and web UI use the same client certificates
+- feat: single <name>.cakercert file for client certificates
+- feat: list only the iCloud certificates that fit the server
+- feat(caker): Certificates category, and client certificates only where eligible
+- fix: address CodeRabbit review (bundle deletion timing, removed cache image)
+- feat(caker): delete-after-use option and both iCloud folders in the certificate import
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
