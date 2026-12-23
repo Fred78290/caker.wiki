@@ -1,29 +1,29 @@
-## 2026-12-06 (Git log summary - main)
+## 2026-12-23 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
-- Fix cache extension and TLS server verification
-- fix(vmnet): address the CodeRabbit review of the control server reload
-- fix(vmnet): a running network follows regenerated agent certificates
-- fix(images): mark a remote image as cached only by its exact fingerprint and disk
-- fix(webui): address the CodeRabbit review of the responsive layout and console keyboard
-- docs: web UI features (wiki), iOS version build phase (CLAUDE.md)
-- fix(webui): keep unsaved settings edits, disable Stop for a network in use
-- fix(webui): reliably show the VM while provisioning
-- feat(webui): follow PackerLite provisioning in the New Instance dialog
-- feat(webui): edit networks
-- feat(webui): delete networks
-- feat(webui): start and stop networks
-- feat(webui): network creation
-- feat(webui): PackerLite options and host capabilities
-- feat: REST API and web UI use the same client certificates
-- feat: single <name>.cakercert file for client certificates
-- feat: list only the iCloud certificates that fit the server
-- feat(caker): Certificates category, and client certificates only where eligible
-- fix: address CodeRabbit review (bundle deletion timing, removed cache image)
-- feat(caker): delete-after-use option and both iCloud folders in the certificate import
+- Don't write the release cache unlocked, and look for updates again
+- Keep release lookups off waiting paths and stop guessing versions
+- Never downgrade a newer agent, and share a failed release lookup
+- Install the latest cakeagent release instead of a pinned version
+- fix(vnc): address review of the tunnel and handshake changes
+- fix(caker): always open VNC through the service's tunnel
+- fix(caker): keep the shell's terminal view across reconnections
+- feat(caker): tell the user when the shell is waiting for reconnection
+- fix(vnc): end the tunnel when the VM's VNC server goes away, and survive short handshakes
+- fix: address review of the shell and console reconnection
+- fix: print the cake home the same whether or not its directory exists
+- fix: per-install paths and cancellation for the install through the agent
+- feat: install and update the agent through the agent, SSH as the fallback
+- fix: restore backward-compatible CakeAgent client overloads
+- chore(cakeagent): pin v1.0.353, the first release with the magic key
+- fix(agent): load every certificate found in a PEM file, not just the first
+- fix(agent): stop a start's wait for an agent that refuses the host
+- fix(agent): fail at once when a shell's credentials are refused
+- fix(agent): connect to a VM, not to a socket address
+- fix(agent): address the review of the per-VM password
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
