@@ -4,6 +4,9 @@
 - See commit highlights below.
 
 ### Updated
+- Fix the local ISO and IPSW examples in the documentation
+- Register the cakectl restart command
+- Fail the build when a local installer ISO is missing
 - Add a bilingual user guide of the useful commands
 - Don't write the release cache unlocked, and look for updates again
 - Keep release lookups off waiting paths and stop guessing versions
@@ -21,9 +24,6 @@
 - fix: restore backward-compatible CakeAgent client overloads
 - chore(cakeagent): pin v1.0.353, the first release with the magic key
 - fix(agent): load every certificate found in a PEM file, not just the first
-- fix(agent): stop a start's wait for an agent that refuses the host
-- fix(agent): fail at once when a shell's credentials are refused
-- fix(agent): connect to a VM, not to a socket address
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
