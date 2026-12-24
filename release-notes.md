@@ -1,9 +1,14 @@
-## 2026-12-24 (Git log summary - main)
+## 2026-12-24 (Git log summary - v1.0.4617)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- ci(appstore): give the App Store tests their own cake home
+- ci(appstore): address the rest of CodeRabbit's review
+- ci(appstore): serialize App Store jobs and keep going without GitHub's notes
+- ci(appstore): build, upload and submit the iOS and tvOS apps
+- ci(appstore): declare no non-exempt encryption and build What's New from PR titles
 - Fix the local ISO and IPSW examples in the documentation
 - Register the cakectl restart command
 - Fail the build when a local installer ISO is missing
@@ -24,10 +29,85 @@
 - fix: restore backward-compatible CakeAgent client overloads
 - chore(cakeagent): pin v1.0.353, the first release with the magic key
 - fix(agent): load every certificate found in a PEM file, not just the first
+- fix(agent): stop a start's wait for an agent that refuses the host
+- fix(agent): fail at once when a shell's credentials are refused
+- fix(agent): connect to a VM, not to a socket address
+- fix(agent): address the review of the per-VM password
+- feat(agent): reach the guest agent with a per-VM password
+- chore(cakeagent): pin v1.0.347
+- fix: lock the cake home cache against parallel lookups
+- Fix cache extension and TLS server verification
+- fix(vmnet): address the CodeRabbit review of the control server reload
+- fix(vmnet): a running network follows regenerated agent certificates
+- fix(images): mark a remote image as cached only by its exact fingerprint and disk
+- fix(webui): address the CodeRabbit review of the responsive layout and console keyboard
+- docs: web UI features (wiki), iOS version build phase (CLAUDE.md)
+- fix(webui): keep unsaved settings edits, disable Stop for a network in use
+- fix(webui): reliably show the VM while provisioning
+- feat(webui): follow PackerLite provisioning in the New Instance dialog
+- feat(webui): edit networks
+- feat(webui): delete networks
+- feat(webui): start and stop networks
+- feat(webui): network creation
+- feat(webui): PackerLite options and host capabilities
+- feat: REST API and web UI use the same client certificates
+- feat: single <name>.cakercert file for client certificates
+- feat: list only the iCloud certificates that fit the server
+- feat(caker): Certificates category, and client certificates only where eligible
+- fix: address CodeRabbit review (bundle deletion timing, removed cache image)
+- feat(caker): delete-after-use option and both iCloud folders in the certificate import
+- fix(auth): name the iCloud bundle after the certificate's fingerprint
+- fix(auth): keep two services' same-named client certificates apart in iCloud
+- fix(caker): enable Connect in the password prompt when a password or certificate is given
+- feat(caker): client certificate per remote service
+- feat: Capabilities RPC for service limits and unix socket path checks
+- fix(service): close open connections when their client certificate is deleted
+- feat(service): accept a client certificate or the password when both are set
+- fix(auth): write iCloud bundles through NSFileCoordinator so upload starts
+- feat(auth): create client certificates in iCloud by default, --no-icloud to opt out
+- feat(ios): import client certificates from iCloud
+- feat(auth): auth create --icloud delivers the certificate as an encrypted bundle
+- feat: add the .cakerauth bundle codec for client certificates in iCloud
+- fix: add timeout and cleanup to agent monitoring task
+- fix: serve the whole TLS certificate chain and refuse an empty PEM file
+- fix: reject auth delete requests without a certificate name
+- fix(agent): a failed download is never installed as the agent
+- fix(agent): download before stopping the agent, and only when the version changes
+- fix(agent): check icacls, hold the delayed-start task during a Windows update
+- fix(agent): keep one ACL restriction and the %% fix after merging review edits
+- fix(agent): harden the Windows certificate update after review
+- Set permissions for certificate directory
+- Fix string manipulation in certificate comparison
+- fix(agent): reinstall the guest agent when its certificates differ from the host's
+- fix: harden client certificate locking and clarify CA documentation
+- fix: address review of the gRPC client certificate commands
+- fix(ios): await setScreenSize call inside withAsyncResult closure
+- feat: issue gRPC client certificates with caked/cakectl auth
+- feat(ios): gate gRPC call completion behind USE_ASYNC_RESULT flag
+- fix(caked): switch Grand Central updates to async promise completion
+- fix(caked): bound vmrun calls, free deleted images and networks
+- fix: apply CodeRabbit review fixes to GCD updater start/stop
+- fix: keep VM update streams alive and replay screenshots to new GCD clients
+- fix: apply CodeRabbit review fixes
+- fix: require a password for every ISO/IPSW install, local paths included
+- feat: bound and cancel SSH work with Shout's session timeout and perform
+- fix: only require the password for autoinstall, bound every SSH login
+- fix: require a password for ISO installs and bound SSH auth with a timeout
+- fix: a forked network no longer holds its starter's output open
+- fix(ci): unblock the swift tests on the self-hosted runner
+- ci: run the tests against the binaries the workflow built
+- fix(caked): create Network.framework's implicit context at start
+- ci: build and test every push to main
+- test(ci): run the swift tests on their own default network
+- fix(compose): address review of custom compose libraries
+- feat(compose): custom compose libraries with add/edit/delete of templates
+- fix(tests): repair the three tests that failed in the release run
+- fix: wait for the temporary vmrun process, not only its PID file
+- fix(caker): fit the network list under the default interface section
 
 ### Notes
-- Summary generated automatically from recent git commits on branch `main`.
-- Command used: `git log --no-merges --oneline -n 20 -- Sources wiki .github/workflows`.
+- Summary generated automatically from recent git commits on branch `v1.0.4617`.
+- Command used: `git log --no-merges --oneline -n 100 -- Sources wiki .github/workflows`.
 
 <!-- markdownlint-disable MD033 MD024 -->
 
