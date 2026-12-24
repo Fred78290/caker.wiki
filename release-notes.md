@@ -1,9 +1,10 @@
-## 2026-12-23 (Git log summary - main)
+## 2026-12-24 (Git log summary - main)
 
 ### Added
 - See commit highlights below.
 
 ### Updated
+- Add a bilingual user guide of the useful commands
 - Don't write the release cache unlocked, and look for updates again
 - Keep release lookups off waiting paths and stop guessing versions
 - Never downgrade a newer agent, and share a failed release lookup
@@ -23,7 +24,6 @@
 - fix(agent): stop a start's wait for an agent that refuses the host
 - fix(agent): fail at once when a shell's credentials are refused
 - fix(agent): connect to a VM, not to a socket address
-- fix(agent): address the review of the per-VM password
 
 ### Notes
 - Summary generated automatically from recent git commits on branch `main`.
